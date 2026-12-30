@@ -1,5 +1,7 @@
 # Evidence for *Executable Payroll Rules: A Formally Checked Reference for Canadian Payroll*
 
+[![DOI](https://zenodo.org/badge/github/1518423084.svg)](https://doi.org/10.5281/zenodo.25802725)
+
 This repository has the scripts, plans and raw results behind the tables in the paper. The paper measures which checks
 catch an error in [`lean-payroll-ca`](https://github.com/amacgregor/lean-payroll-ca), a Lean 4 specification of Canada's
 payroll deduction formulas.
@@ -231,4 +233,5 @@ addresses and checksums. The papers that the paper cites are not included either
 
 ## License
 
-The code and data are under the [MIT license](LICENSE). To cite them, see [`CITATION.cff`](CITATION.cff).
+The code and data are under the [MIT license](LICENSE). To cite them, see
+[`CITATION.cff`](CITATION.cff). The paper uses release 1.0.0, [10.5281/zenodo.25802726](https://doi.org/10.5281/zenodo.25802726).
