@@ -1,58 +1,234 @@
 # Evidence for *Executable Payroll Rules: A Formally Checked Reference for Canadian Payroll*
 
-An AI coding agent wrote these scripts and ran them under the author's direction, on 29 and 30 December 2026. Appendix A of the paper says which files are behind each table. The code and the data in this folder are under the MIT license (`LICENSE`).
+This repository has the scripts, plans and raw results behind the tables in the paper. The paper measures which checks
+catch an error in [`lean-payroll-ca`](https://github.com/amacgregor/lean-payroll-ca), a Lean 4 specification of Canada's
+payroll deduction formulas.
 
-Everything a result in the paper rests on is in this folder: the script that ran, the plan it ran from, and its output. The clones the scripts run in are scratch and can be deleted; this file says how to make them again.
+[`summary.md`](summary.md) has the full results of the runs with seeded errors.
 
-## Set up again
+## Where each result is
 
+| Folder | Experiment | Tables in the paper |
+|---|---|---|
+| [`e1/`](e1) | [Clean builds of the repositories](#clean-builds) | Section 8.2 |
+| [`e1b/`](e1b) | [Clean build after the fixes](#clean-builds) | 1 |
+| [`e2/`](e2) | [Replay of the January 2027 update](#replay) | 4, 5 |
+| [`e4/`](e4) | [Wrong amounts](#wrong-amounts) | 3, 6 |
+| [`e4/`](e4) | [Rule switches](#rule-switches) | 6, 9 |
+| [`e4/`](e4) | [Changed formulas](#changed-formulas) | 6, 10, 11 |
+| [`e5/`](e5) | [Errors in the Rust library](#rust-library) | 7 |
+| [`e8/`](e8) | [Recount of the calculator results](#calculator-results) | 8 |
+
+The folder names are the experiment numbers of the evaluation plan. The logs use them too: `E4a` is wrong amounts,
+`E4b` is rule switches and `E4c` is changed formulas.
+
+## Check the tables without a build
+
+These commands read the recorded results. They need Python 3.12. The last two also need a clone of
+`lean-payroll-ca` at `9b64a2f`.
+
+```bash
+python3 -I analyze.py . | diff - summary.md
+python3 -I e4/formulas_split.py <clone> . | diff - e4/formulas-split.md
+python3 -I e2/count_replay.py <clone> . | diff - e2/count-replay.txt
 ```
-git clone https://github.com/amacgregor/lean-payroll-ca    && git -C lean-payroll-ca checkout 9b64a2f3678eefe2f8d6ace69ec4a746c06042cd
-git clone https://github.com/amacgregor/lean-payroll-ca v513 && git -C v513 checkout f62c3b5b9c01aef3c3681799b7d354786d2f768f   # the commit with the fixes
-git clone https://github.com/amacgregor/lean-employment-ca && git -C lean-employment-ca checkout 708e210f214a8fd3bf0451e7462aefc4a6b1abbb
+
+No output from `diff` means that the tables match.
+
+## Set up a new run
+
+You need Lean 4.37.0 through [elan](https://github.com/leanprover/elan), Python 3.12, and Cargo 1.96.1 for the Rust
+library. Allow 16 GiB of memory for each Lean build, and run one build at a time. Our first run had several builds at once
+on a machine with 16 GiB, and the system stopped some of them.
+
+Run this from the root of this repository:
+
+```bash
+export EV=$PWD WORK=$PWD/../evidence-work
+mkdir -p $WORK/out/e1 $WORK/out/e1b $WORK/out/e2 $WORK/out/e4 $WORK/out/e5
+cd $WORK
+git clone https://github.com/amacgregor/lean-payroll-ca reference
+git -C reference checkout 9b64a2f3678eefe2f8d6ace69ec4a746c06042cd
+git clone https://github.com/amacgregor/lean-payroll-ca fixed
+git -C fixed checkout f62c3b5b9c01aef3c3681799b7d354786d2f768f
+git clone https://github.com/amacgregor/lean-employment-ca employment
+git -C employment checkout 708e210f214a8fd3bf0451e7462aefc4a6b1abbb
+git clone https://github.com/amacgregor/payroll-ca-rs rust
+git -C rust checkout 826775250419a161425243154db444d36902b6bd
 python3 -m venv venv && venv/bin/pip install jsonschema==4.25.1
+export SCHEMA_PY=$WORK/venv/bin/python
+(cd reference && lake build TaxLean oracle)
+cp -r reference scratch
+cp $EV/e4/plan*.json out/e4/ && cp $EV/e5/plan.json out/e5/
 ```
 
-Lean 4.37.0 through elan (each repo's `lean-toolchain` selects it). Python 3.12. Host details are in `e1/*-env.txt`.
+| Clone | Commit | Used for |
+|---|---|---|
+| `reference` | `9b64a2f` | The unchanged specification that results are compared with |
+| `scratch` | `9b64a2f` | The copy that the scripts put errors into |
+| `fixed` | `f62c3b5` | The specification after the fixes that the replay led to |
+| `employment` | `708e210` | The employment standards repository |
+| `rust` | `8267752` | The Rust library that follows the specification |
 
-## What is here
+The commands below write to `$WORK/out`. Keep new results out of this repository's folders, because most scripts skip an
+error that already has a result in the output file.
 
-| Folder | Plan rows | Run with | Outputs |
-|---|---|---|---|
-| `e1/` | E1, E7, E9 | `SCHEMA_PY=venv/bin/python bash e1/run_steps.sh <payroll\|employment> <clone> e1` ; axiom audit: copy `e1/axioms_<repo>.lean` into the clone and `lake env lean` it | `*-summary.tsv`, one log per CI step, `*-env.txt`, `*-final-tree.txt`, `*-axioms.log` |
-| `e4/` | E4 | `python3 e4/seed_amounts.py plan <clone> e4/plan.json` then `bash e4/run_all.sh <built clone> <scratch dir> e4 6`; then `bash e4/run_next.sh <scratch dir> e4` | `plan*.json` (frozen before each run; hashes in `run-info.txt`), `results-w*.jsonl` (amounts), `rules-w*.jsonl`, `formulas-w*.jsonl`, `timing-A001-*` Follow-ups, added after the runs: `python3 -I e4/survivors_detail.py <scratch clone> <clean built clone> e4/plan-rules.json e4/survivors-detail ER00 ER01 ER02 GR10 GR13` (supersedes `e4/rules-survivors.jsonl`, which counted added lines only); `bash e4/run_followup.sh <scratch dir> e4` (one build at a time: formula seeds with the oracle rebuilt, and the seeds whose builds the kernel killed; the vector counts in `e4/formulas-w*.jsonl` are void, and rows of `e4/formulas-followup-w*.jsonl` with no `error_lines` and a failed build are killed builds). Then `python3 -I e4/formulas_differential.py <scratch clone> <clean built clone> e4/plan-formulas.json e4/formulas-differential [--targeted or --modes] <seed ids>` compares changed and unchanged oracles on generated requests. `summary.md` is written by `python3 -I analyze.py . > summary.md`. **Run one Lean build at a time: the terminal's cgroup has a 16 GiB limit, and `run_all.sh` and `run_next.sh` with several workers went over it.** |
+## Clean builds
 
-| `e5/` | E5 | `python3 e5/seed_rust.py plan <payroll-ca-rs clone> e5/plan.json` then `bash e5/run_rust.sh <payroll-ca-rs clone> <built lean-payroll-ca clone> <scratch dir> e5 2` | `plan.json`, `baseline.log`, `results-r*.jsonl`, `run-info.txt` |
-| `e2/` | E2 | `design.md` says how. Step 1: `cd scripts && npm ci && node fetch_text.mjs <url> ../spec/t4127-2027.txt`. Step 2: `python3 e2/enter_2027_01.py <clone>` | `step1.log`, `partA.log`, `partA-quebec.log`, `partB.log`; `repo-fix-prompt.md` is the prompt for the fixes to `lean-payroll-ca` |
-| `e1b/` | E1 at `f62c3b5` | `SCHEMA_PY=venv/bin/python bash e1b/run_steps.sh <clone at f62c3b5> e1b`; axiom audit: in the clone, `lake env lean <path to>/e1/axioms_payroll.lean` | `summary.tsv`, one log per CI step, `env.txt`, `final-tree.txt`, `axioms.log` |
-| `e2/` again | E2 part B at `f62c3b5` | `python3 -I e2/partB_f62c3b5.py <built clone at f62c3b5> e2 e1b/run_steps.sh venv/bin/python` | `partB-f62c3b5.log`, `partB-f62c3b5.json`, `partB-f62c3b5-ci/`, `partB-f62c3b5-reading.md` |
-| `e4/` follow-up 3 | E4c | `python3 -I e4/settle_undetermined.py <scratch clone at 9b64a2f> <built clone at 9b64a2f> e4/plan-formulas.json e4/formulas-settle`; then in the built clone `lake env lean <path to>/e4/formulas-settle/method2.lean` | `formulas-settle/settle.jsonl`, `requests.json`, `method2.out`, `settle-undetermined.md` |
-| `e4/` amounts with PDOC tests regenerated | E4a | in a clone at `9b64a2f` after `lake build TaxLean.Editions.Jan2027.Pdoc`: `python3 -I e4/amounts_pdoc_regenerated.py <that clone> e4 e4/amounts-pdoc-regenerated.jsonl`. Corrects the PDOC column of the amount runs, which skipped `gen_pdoc_tests.py` | `amounts-pdoc-regenerated.jsonl` |
-| `e4/` amounts at `f62c3b5` | E4a | `python3 -I e4/amounts_recheck.py <clone at f62c3b5> e4/plan.json e4 e4/amounts-recheck-f62c3b5.jsonl` | `amounts-recheck-f62c3b5.jsonl` |
-| `e2/` patches | E2 part B | made with `git diff` in the scratch clones; `vectors/` left out, with its `--stat` beside each | `partB-9b64a2f-edition-2027-07.patch` and `partB-f62c3b5-edition-2027-07.patch`: the edition added in each replay. `partA-entered-2027-01.json`: the January 2027 file as the second operator entered it (differs from the repository's only in its source note) |
-| `e5/` timing | E5 | one seed run before the plan, to estimate the run's length | `timing-one-seed.plan.json`, `timing-one-seed.jsonl` |
-| `e8/` | E8 | `python3 -I e8/recount.py <clone> > e8/recount.json` | `recount.json` |
-| `analyze.py` | E4, E5, E6 | `python3 -I analyze.py . > summary.md` | `summary.md`: one table per run, and it says when a run has not finished |
+`run_steps.sh` runs the repository's own CI steps in order and records each exit code and time.
 
-The Rust library: `git clone https://github.com/amacgregor/payroll-ca-rs && git -C payroll-ca-rs checkout 826775250419a161425243154db444d36902b6bd`.
+```bash
+bash $EV/e1/run_steps.sh payroll $WORK/reference $WORK/out/e1
+bash $EV/e1/run_steps.sh employment $WORK/employment $WORK/out/e1
+bash $EV/e1b/run_steps.sh $WORK/fixed $WORK/out/e1b
+```
 
-The fetched T4127 text is CRA's and the Quebec guide is Revenu Québec's; neither is kept here. `e2/step1.log` and `e2/partA-quebec.log` have their checksums.
+To list the axioms that the proofs use, run this after the clean build:
 
-## Reading notes
+```bash
+cd $WORK/fixed && lake env lean $EV/e1/axioms_payroll.lean
+```
 
-- Lines that name `e1`, `E4a` and so on use the plan's names for the runs. "The brief" is the author's private plan for the paper and is not included.
-- `e2/partA.log` says 302 values: that compares the whole file, with the Quebec block still copied from the repository. `e2/count_replay.py` counts the amounts that were typed: 270, none different.
-- `e4/formulas_split.py` was added on 30 December 2026, after the runs. It sorts the recorded errors of the rejected formulas into proofs, fixed cases and calculator results.
-- In `e2/partA-quebec.log` and `e2/partB.log` the path of the scratch folder is replaced with `<work>/`. No other output was changed.
-- `e4/rules-survivors.jsonl` and the vector counts in `e4/formulas-w*.jsonl` are superseded, as the table above says.
+Results: `*summary.tsv`, one log per step, `*env.txt` with the versions, and `*axioms.log`.
 
-## Not included
+## Replay
 
-- T4127 is CRA's text and TP-1015.F is Revenu Québec's. `lean-payroll-ca/docs/sources.md` has their addresses and checksums. To repeat step 1 of the replay, fetch them from the agencies.
-- The papers cited in the related work.
+An AI agent entered the January 2027 edition again from the agencies' documents, then added a made-up July 2027 edition
+that has no document and no calculator results. [`e2/design.md`](e2/design.md) has the method, written before the run.
 
-## Rules
+The two entry scripts hold the amounts as the agent typed them:
 
-- A plan file is written and hashed before its run. It is never edited after.
-- Outputs are appended by the scripts. Nothing in them is edited by hand.
-- The working repositories are never touched. All runs are in clones.
+```bash
+git clone $WORK/reference $WORK/replay
+python3 $EV/e2/enter_2027_01.py $WORK/replay
+python3 $EV/e2/enter_quebec_2027_01.py $WORK/replay
+```
+
+The July 2027 edition at `f62c3b5`, in a copy of the clone that the clean build made:
+
+```bash
+cp -r $WORK/fixed $WORK/fixed-2027-07
+python3 -I $EV/e2/partB_f62c3b5.py $WORK/fixed-2027-07 $WORK/out/e2 $EV/e1b/run_steps.sh $SCHEMA_PY
+```
+
+| File in `e2/` | Contents |
+|---|---|
+| `count-replay.txt` | The number of amounts typed (270) and the number that differ (0) |
+| `partA-entered-2027-01.json` | The January 2027 file as the agent entered it |
+| `step1.log`, `partA.log`, `partA-quebec.log` | The January 2027 entry, with the checksums of the documents |
+| `partB.log` | The July 2027 edition at `9b64a2f` |
+| `partB-f62c3b5.log`, `.json`, `-ci/` | The July 2027 edition at `f62c3b5` |
+| [`partB-f62c3b5-reading.md`](e2/partB-f62c3b5-reading.md) | What the second run shows |
+| `partB-*-edition-2027-07.patch` | The files added for the July 2027 edition |
+| [`repo-fix-prompt.md`](e2/repo-fix-prompt.md) | The instructions for the fixes between the two commits |
+
+`partA.log` counts 302 values because it compares the whole file, including the Quebec amounts before they were typed.
+
+## Wrong amounts
+
+`plan.json` has 239 wrong amounts for the January 2027 edition. The script puts them in one at a time and runs each check
+by itself.
+
+```bash
+cd $WORK
+python3 $EV/e4/seed_amounts.py run scratch out/e4/plan.json out/e4/results-w0.jsonl 0 1
+```
+
+Two later runs complete the results. The first regenerates the PDOC tests for each error, as the update procedure does.
+The second repeats the document comparison at `f62c3b5`.
+
+```bash
+python3 -I $EV/e4/amounts_pdoc_regenerated.py scratch out/e4 out/e4/amounts-pdoc-regenerated.jsonl
+python3 $EV/e4/amounts_recheck.py fixed out/e4/plan.json out/e4 out/e4/amounts-recheck-f62c3b5.jsonl
+```
+
+Results: `results-w*.jsonl`, `amounts-pdoc-regenerated.jsonl` and `amounts-recheck-f62c3b5.jsonl`.
+
+## Rule switches
+
+`plan-rules.json` has 26 changes to the settings that say which rule applies. `survivors_detail.py` takes the changes that
+passed every check and lists the stored test cases that they alter.
+
+```bash
+cd $WORK
+python3 $EV/e4/seed_rules.py run scratch out/e4/plan-rules.json out/e4/rules-w0.jsonl 0 1
+python3 -I $EV/e4/survivors_detail.py scratch reference out/e4/plan-rules.json out/e4/survivors-detail ER00 ER01 ER02 GR10 GR11 GR13
+```
+
+Results: `rules-w*.jsonl`, `rules-rerun-killed.jsonl` and `survivors-detail/`. `rules-rerun-killed.jsonl` replaces the
+result of `GR11`, whose first build ran out of memory. `survivors-detail/` replaces `rules-survivors.jsonl`, which counted
+only added lines.
+
+## Changed formulas
+
+`plan-formulas.json` has 60 changes to the formulas, 10 of each kind. The first script builds the library with each change.
+The second rebuilds the oracle for the changes that pass and regenerates the stored test cases.
+
+```bash
+cd $WORK
+python3 $EV/e4/mutate_rules.py run scratch out/e4/plan-formulas.json out/e4/formulas-w0.jsonl 0 1
+python3 -I $EV/e4/formulas_followup.py scratch out/e4/plan-formulas.json out/e4
+```
+
+For the changes that pass every CI step, two more scripts look for a request that gets a different answer. The first uses
+generated requests. The second uses requests written for ten of the formulas.
+
+```bash
+SEEDS="FM09 HM11 HM12 HM13 HM14 HM16 HM17 HM18 HM19 HM21 HM25 HM26 HM27 HM42 HM45 HM48 HM51 HM52 HM53"
+python3 -I $EV/e4/formulas_differential.py scratch reference out/e4/plan-formulas.json out/e4/formulas-differential $SEEDS
+python3 -I $EV/e4/settle_undetermined.py scratch reference out/e4/plan-formulas.json out/e4/formulas-settle
+```
+
+Add `--targeted` or `--modes` before `$SEEDS` for the other two sets of generated requests. We left `HM45` and `HM52` out
+of those sets, because the first set already showed a difference.
+
+| File in `e4/` | Contents |
+|---|---|
+| `formulas-w*.jsonl` | The build result of each change |
+| `formulas-followup-w*.jsonl`, `formulas-followup/` | The effect on the stored test cases, and the repeated builds |
+| `formulas-differential/` | The comparison on generated requests |
+| [`formulas-settle/settle-undetermined.md`](e4/formulas-settle/settle-undetermined.md) | What each of the ten changes does |
+| [`formulas-split.md`](e4/formulas-split.md) | Which kind of check rejected each change |
+
+Use `formulas-followup-w*.jsonl` for the effect on the stored test cases. The counts in `formulas-w*.jsonl` came from an
+oracle that had not been rebuilt. A failed build with no `error_lines` ran out of memory and is not a result.
+
+## Rust library
+
+`plan.json` has 239 errors of the same kinds for `payroll-ca-rs`. The script tests the unchanged library first and stops if
+a test fails.
+
+```bash
+bash $EV/e5/run_rust.sh $WORK/rust $WORK/reference $WORK $WORK/out/e5 1
+```
+
+Results: `baseline.log` and `results-r*.jsonl`. The `timing-*` files are trial runs that we used to estimate the time.
+
+## Calculator results
+
+`recount.py` counts the recorded results of the two official calculators again from the raw files in `lean-payroll-ca`.
+
+```bash
+python3 -I $EV/e8/recount.py $WORK/reference | diff - $EV/e8/recount.json
+```
+
+## How the runs were made
+
+- An AI coding agent wrote the scripts and ran them under the author's direction on 29 and 30 December 2026.
+- Each plan of errors was written before its run. `e4/run-info.txt` and `e5/run-info.txt` have the SHA-256 checksums.
+- We wrote the follow-up scripts after the first results, so they are not part of the plans.
+- Our runs used several copies of the clone at once, through `run_all.sh`, `run_next.sh` and `run_rust.sh`. That is why the
+  results are split into files such as `results-w0.jsonl` to `results-w5.jsonl`.
+- In `e2/partA-quebec.log` and `e2/partB.log`, `<work>/` replaces the path of a temporary folder. We changed no other
+  output.
+- Some files mention "the brief", the author's planning notes for the paper. They are not included.
+
+## What is not included
+
+T4127 belongs to the Canada Revenue Agency and TP-1015.F to Revenu Québec, so neither is copied here.
+[`docs/sources.md`](https://github.com/amacgregor/lean-payroll-ca/blob/main/docs/sources.md) in `lean-payroll-ca` has their
+addresses and checksums. The papers that the paper cites are not included either.
+
+## License
+
+The code and data are under the [MIT license](LICENSE). To cite them, see [`CITATION.cff`](CITATION.cff).
