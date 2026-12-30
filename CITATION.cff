@@ -6,6 +6,7 @@ abstract: "The scripts, frozen plans and raw results behind the evaluation in th
 authors:
   - family-names: MacGregor
     given-names: Allan
+    orcid: "https://orcid.org/0009-0004-3679-1630"
 version: 1.0.0
 date-released: 2026-12-30
 license: MIT
