@@ -1,0 +1,3369 @@
+[
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.baseRate",
+    "from": "0.0475",
+    "to": "0.0495"
+   }
+  ],
+  "note": "",
+  "id": "A000"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.max2",
+    "from": "428.00",
+    "to": "416.00"
+   }
+  ],
+  "note": "",
+  "id": "A001"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.maxBase",
+    "from": "3477.00",
+    "to": "3519.45"
+   }
+  ],
+  "note": "",
+  "id": "A002"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.maxTotal",
+    "from": "4209.00",
+    "to": "4230.45"
+   }
+  ],
+  "note": "",
+  "id": "A003"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.rate",
+    "from": "0.0575",
+    "to": "0.0595"
+   }
+  ],
+  "note": "",
+  "id": "A004"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.yampe",
+    "from": "87400",
+    "to": "85000"
+   }
+  ],
+  "note": "",
+  "id": "A005"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "cpp.ympe",
+    "from": "76700",
+    "to": "74600"
+   }
+  ],
+  "note": "",
+  "id": "A006"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "ei.maxInsurable",
+    "from": "70800",
+    "to": "68900"
+   }
+  ],
+  "note": "",
+  "id": "A007"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "ei.maxPremium",
+    "from": "1161.12",
+    "to": "1123.07"
+   }
+  ],
+  "note": "",
+  "id": "A008"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "ei.rate",
+    "from": "0.0164",
+    "to": "0.0163"
+   }
+  ],
+  "note": "",
+  "id": "A009"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.A[1]",
+    "from": 60044,
+    "to": 58523
+   }
+  ],
+  "note": "",
+  "id": "A010"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.A[2]",
+    "from": 120088,
+    "to": 117045
+   }
+  ],
+  "note": "",
+  "id": "A011"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.A[3]",
+    "from": 186157,
+    "to": 181440
+   }
+  ],
+  "note": "",
+  "id": "A012"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.A[4]",
+    "from": 265203,
+    "to": 258482
+   }
+  ],
+  "note": "",
+  "id": "A013"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.K[1]",
+    "from": 3903,
+    "to": 3804
+   }
+  ],
+  "note": "",
+  "id": "A014"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.K[2]",
+    "from": 10508,
+    "to": 10241
+   }
+  ],
+  "note": "",
+  "id": "A015"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.K[3]",
+    "from": 16092,
+    "to": 15685
+   }
+  ],
+  "note": "",
+  "id": "A016"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.K[4]",
+    "from": 26701,
+    "to": 26024
+   }
+  ],
+  "note": "",
+  "id": "A017"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.bpaEnd",
+    "from": "265203",
+    "to": "258482"
+   }
+  ],
+  "note": "",
+  "id": "A018"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.bpaMax",
+    "from": "16879",
+    "to": "16452"
+   }
+  ],
+  "note": "",
+  "id": "A019"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.bpaMin",
+    "from": "15214",
+    "to": "14829"
+   }
+  ],
+  "note": "",
+  "id": "A020"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.bpaStart",
+    "from": "186157",
+    "to": "181440"
+   }
+  ],
+  "note": "",
+  "id": "A021"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "federal.cea",
+    "from": "1540",
+    "to": "1501"
+   }
+  ],
+  "note": "",
+  "id": "A022"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.A[1]",
+    "from": 62424,
+    "to": 61200
+   }
+  ],
+  "note": "",
+  "id": "A023"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.A[2]",
+    "from": 157344,
+    "to": 154259
+   }
+  ],
+  "note": "",
+  "id": "A024"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.A[3]",
+    "from": 188813,
+    "to": 185111
+   }
+  ],
+  "note": "",
+  "id": "A025"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.A[4]",
+    "from": 251750,
+    "to": 246813
+   }
+  ],
+  "note": "",
+  "id": "A026"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.A[5]",
+    "from": 377625,
+    "to": 370220
+   }
+  ],
+  "note": "",
+  "id": "A027"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.KP[1]",
+    "from": 1248,
+    "to": 1224
+   }
+  ],
+  "note": "",
+  "id": "A028"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.KP[2]",
+    "from": 4395,
+    "to": 4309
+   }
+  ],
+  "note": "",
+  "id": "A029"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.KP[3]",
+    "from": 6283,
+    "to": 6160
+   }
+  ],
+  "note": "",
+  "id": "A030"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.KP[4]",
+    "from": 8801,
+    "to": 8628
+   }
+  ],
+  "note": "",
+  "id": "A031"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.KP[5]",
+    "from": 12577,
+    "to": 12331
+   }
+  ],
+  "note": "",
+  "id": "A032"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.basic",
+    "from": "23225",
+    "to": "22769"
+   }
+  ],
+  "note": "",
+  "id": "A033"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.AB.rule.floor",
+    "from": "4993.92",
+    "to": "4896.00"
+   }
+  ],
+  "note": "",
+  "id": "A034"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[1]",
+    "from": 1058,
+    "to": 786
+   }
+  ],
+  "note": "",
+  "id": "A035"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[2]",
+    "from": 3878,
+    "to": 3606
+   }
+  ],
+  "note": "",
+  "id": "A036"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[3]",
+    "from": 5948,
+    "to": 5676
+   }
+  ],
+  "note": "",
+  "id": "A037"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[4]",
+    "from": 9332,
+    "to": 9061
+   }
+  ],
+  "note": "",
+  "id": "A038"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[5]",
+    "from": 13331,
+    "to": 13059
+   }
+  ],
+  "note": "",
+  "id": "A039"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[6]",
+    "from": 23156,
+    "to": 22884
+   }
+  ],
+  "note": "",
+  "id": "A040"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.V[0]",
+    "from": "0.0560",
+    "to": "0.0614"
+   }
+  ],
+  "note": "",
+  "id": "A041"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.BC.rule.reductionBase",
+    "from": "690",
+    "to": "805"
+   }
+  ],
+  "note": "",
+  "id": "A042"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.A[1]",
+    "from": 53693,
+    "to": 52333
+   }
+  ],
+  "note": "",
+  "id": "A043"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.A[2]",
+    "from": 107388,
+    "to": 104666
+   }
+  ],
+  "note": "",
+  "id": "A044"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.A[3]",
+    "from": 198902,
+    "to": 193861
+   }
+  ],
+  "note": "",
+  "id": "A045"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[1]",
+    "from": 2470,
+    "to": 2407
+   }
+  ],
+  "note": "",
+  "id": "A046"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[2]",
+    "from": 4618,
+    "to": 4501
+   }
+  ],
+  "note": "",
+  "id": "A047"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[3]",
+    "from": 11579,
+    "to": 11286
+   }
+  ],
+  "note": "",
+  "id": "A048"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NB.basic",
+    "from": "14019",
+    "to": "13664"
+   }
+  ],
+  "note": "",
+  "id": "A049"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[1]",
+    "from": 46152,
+    "to": 44678
+   }
+  ],
+  "note": "",
+  "id": "A050"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[2]",
+    "from": 92303,
+    "to": 89354
+   }
+  ],
+  "note": "",
+  "id": "A051"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[3]",
+    "from": 164792,
+    "to": 159528
+   }
+  ],
+  "note": "",
+  "id": "A052"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[4]",
+    "from": 230710,
+    "to": 223340
+   }
+  ],
+  "note": "",
+  "id": "A053"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[5]",
+    "from": 294734,
+    "to": 285319
+   }
+  ],
+  "note": "",
+  "id": "A054"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[6]",
+    "from": 589469,
+    "to": 570638
+   }
+  ],
+  "note": "",
+  "id": "A055"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.A[7]",
+    "from": 1178938,
+    "to": 1141275
+   }
+  ],
+  "note": "",
+  "id": "A056"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[1]",
+    "from": 2677,
+    "to": 2591
+   }
+  ],
+  "note": "",
+  "id": "A057"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[2]",
+    "from": 3877,
+    "to": 3753
+   }
+  ],
+  "note": "",
+  "id": "A058"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[3]",
+    "from": 7173,
+    "to": 6943
+   }
+  ],
+  "note": "",
+  "id": "A059"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[4]",
+    "from": 11787,
+    "to": 11410
+   }
+  ],
+  "note": "",
+  "id": "A060"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[5]",
+    "from": 14734,
+    "to": 14263
+   }
+  ],
+  "note": "",
+  "id": "A061"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[6]",
+    "from": 17681,
+    "to": 17117
+   }
+  ],
+  "note": "",
+  "id": "A062"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[7]",
+    "from": 23576,
+    "to": 22823
+   }
+  ],
+  "note": "",
+  "id": "A063"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NL.basic",
+    "from": "15495",
+    "to": "15000"
+   }
+  ],
+  "note": "",
+  "id": "A064"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.A[1]",
+    "from": 32080,
+    "to": 30995
+   }
+  ],
+  "note": "",
+  "id": "A065"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.A[2]",
+    "from": 64160,
+    "to": 61991
+   }
+  ],
+  "note": "",
+  "id": "A066"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.A[3]",
+    "from": 100827,
+    "to": 97417
+   }
+  ],
+  "note": "",
+  "id": "A067"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.A[4]",
+    "from": 162624,
+    "to": 157124
+   }
+  ],
+  "note": "",
+  "id": "A068"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.KP[1]",
+    "from": 1976,
+    "to": 1909
+   }
+  ],
+  "note": "",
+  "id": "A069"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.KP[2]",
+    "from": 3080,
+    "to": 2976
+   }
+  ],
+  "note": "",
+  "id": "A070"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.KP[3]",
+    "from": 3917,
+    "to": 3784
+   }
+  ],
+  "note": "",
+  "id": "A071"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.KP[4]",
+    "from": 9608,
+    "to": 9283
+   }
+  ],
+  "note": "",
+  "id": "A072"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NS.basic",
+    "from": "12350",
+    "to": "11932"
+   }
+  ],
+  "note": "",
+  "id": "A073"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.A[1]",
+    "from": 54381,
+    "to": 53003
+   }
+  ],
+  "note": "",
+  "id": "A074"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.A[2]",
+    "from": 108765,
+    "to": 106009
+   }
+  ],
+  "note": "",
+  "id": "A075"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.A[3]",
+    "from": 176827,
+    "to": 172346
+   }
+  ],
+  "note": "",
+  "id": "A076"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.KP[1]",
+    "from": 1468,
+    "to": 1431
+   }
+  ],
+  "note": "",
+  "id": "A077"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.KP[2]",
+    "from": 5384,
+    "to": 5247
+   }
+  ],
+  "note": "",
+  "id": "A078"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.KP[3]",
+    "from": 8655,
+    "to": 8436
+   }
+  ],
+  "note": "",
+  "id": "A079"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NT.basic",
+    "from": "18672",
+    "to": "18198"
+   }
+  ],
+  "note": "",
+  "id": "A080"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.A[1]",
+    "from": 57252,
+    "to": 55801
+   }
+  ],
+  "note": "",
+  "id": "A081"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.A[2]",
+    "from": 114503,
+    "to": 111602
+   }
+  ],
+  "note": "",
+  "id": "A082"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.A[3]",
+    "from": 186156,
+    "to": 181439
+   }
+  ],
+  "note": "",
+  "id": "A083"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[1]",
+    "from": 1718,
+    "to": 1674
+   }
+  ],
+  "note": "",
+  "id": "A084"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[2]",
+    "from": 4008,
+    "to": 3906
+   }
+  ],
+  "note": "",
+  "id": "A085"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[3]",
+    "from": 8662,
+    "to": 8442
+   }
+  ],
+  "note": "",
+  "id": "A086"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.NU.basic",
+    "from": "20170",
+    "to": "19659"
+   }
+  ],
+  "note": "",
+  "id": "A087"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.A[1]",
+    "from": 55023,
+    "to": 53891
+   }
+  ],
+  "note": "",
+  "id": "A088"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.A[2]",
+    "from": 110049,
+    "to": 107785
+   }
+  ],
+  "note": "",
+  "id": "A089"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[1]",
+    "from": 2256,
+    "to": 2210
+   }
+  ],
+  "note": "",
+  "id": "A090"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[2]",
+    "from": 4468,
+    "to": 4376
+   }
+  ],
+  "note": "",
+  "id": "A091"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[3]",
+    "from": 5968,
+    "to": 5876
+   }
+  ],
+  "note": "",
+  "id": "A092"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[4]",
+    "from": 8168,
+    "to": 8076
+   }
+  ],
+  "note": "",
+  "id": "A093"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.basic",
+    "from": "13261",
+    "to": "12989"
+   }
+  ],
+  "note": "",
+  "id": "A094"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.dependant",
+    "from": "566",
+    "to": "554"
+   }
+  ],
+  "note": "",
+  "id": "A095"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.reductionBase",
+    "from": "306",
+    "to": "300"
+   }
+  ],
+  "note": "",
+  "id": "A096"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.surtax1",
+    "from": "5940",
+    "to": "5818"
+   }
+  ],
+  "note": "",
+  "id": "A097"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.surtax2",
+    "from": "7603",
+    "to": "7446"
+   }
+  ],
+  "note": "",
+  "id": "A098"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.PE.KP[5]",
+    "from": 8464,
+    "to": 10464
+   }
+  ],
+  "note": "",
+  "id": "A099"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.PE.V[5]",
+    "from": "0.2000",
+    "to": "0.2100"
+   }
+  ],
+  "note": "",
+  "id": "A100"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.SK.A[1]",
+    "from": 55950,
+    "to": 54532
+   }
+  ],
+  "note": "",
+  "id": "A101"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.SK.A[2]",
+    "from": 159856,
+    "to": 155805
+   }
+  ],
+  "note": "",
+  "id": "A102"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.SK.KP[1]",
+    "from": 1119,
+    "to": 1091
+   }
+  ],
+  "note": "",
+  "id": "A103"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.SK.KP[2]",
+    "from": 4316,
+    "to": 4207
+   }
+  ],
+  "note": "",
+  "id": "A104"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.SK.basic",
+    "from": "21411",
+    "to": "20381"
+   }
+  ],
+  "note": "",
+  "id": "A105"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.A[1]",
+    "from": 60044,
+    "to": 58523
+   }
+  ],
+  "note": "",
+  "id": "A106"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.A[2]",
+    "from": 120088,
+    "to": 117045
+   }
+  ],
+  "note": "",
+  "id": "A107"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.A[3]",
+    "from": 186157,
+    "to": 181440
+   }
+  ],
+  "note": "",
+  "id": "A108"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.KP[1]",
+    "from": 1561,
+    "to": 1522
+   }
+  ],
+  "note": "",
+  "id": "A109"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.KP[2]",
+    "from": 3843,
+    "to": 3745
+   }
+  ],
+  "note": "",
+  "id": "A110"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.KP[3]",
+    "from": 7380,
+    "to": 7193
+   }
+  ],
+  "note": "",
+  "id": "A111"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.KP[4]",
+    "from": 18380,
+    "to": 18193
+   }
+  ],
+  "note": "",
+  "id": "A112"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "provinces.YT.basic",
+    "from": "16879",
+    "to": "16452"
+   }
+  ],
+  "note": "",
+  "id": "A113"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.ei.maxPremium",
+    "from": "913.32",
+    "to": "895.70"
+   }
+  ],
+  "note": "",
+  "id": "A114"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.ei.rate",
+    "from": "0.0129",
+    "to": "0.0130"
+   }
+  ],
+  "note": "",
+  "id": "A115"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.qpip.employerMax",
+    "from": "638.12",
+    "to": "620.06"
+   }
+  ],
+  "note": "",
+  "id": "A116"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.qpip.maxInsurable",
+    "from": "106000",
+    "to": "103000"
+   }
+  ],
+  "note": "",
+  "id": "A117"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.qpip.maxPremium",
+    "from": "455.80",
+    "to": "442.90"
+   }
+  ],
+  "note": "",
+  "id": "A118"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.qpp.maxBase",
+    "from": "3879.60",
+    "to": "3768.30"
+   }
+  ],
+  "note": "",
+  "id": "A119"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.qpp.maxTotal",
+    "from": "4611.60",
+    "to": "4479.30"
+   }
+  ],
+  "note": "",
+  "id": "A120"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.A[1]",
+    "from": 56055,
+    "to": 54345
+   }
+  ],
+  "note": "",
+  "id": "A121"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.A[2]",
+    "from": 112105,
+    "to": 108680
+   }
+  ],
+  "note": "",
+  "id": "A122"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.A[3]",
+    "from": 136410,
+    "to": 132245
+   }
+  ],
+  "note": "",
+  "id": "A123"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.K[1]",
+    "from": 2802,
+    "to": 2717
+   }
+  ],
+  "note": "",
+  "id": "A124"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.K[2]",
+    "from": 8408,
+    "to": 8151
+   }
+  ],
+  "note": "",
+  "id": "A125"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.K[3]",
+    "from": 10795,
+    "to": 10465
+   }
+  ],
+  "note": "",
+  "id": "A126"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.basic",
+    "from": "19549",
+    "to": "18952"
+   }
+  ],
+  "note": "",
+  "id": "A127"
+ },
+ {
+  "class": "A",
+  "kind": "stale",
+  "edits": [
+   {
+    "path": "quebec.tax.workersMax",
+    "from": "1495",
+    "to": "1450"
+   }
+  ],
+  "note": "",
+  "id": "A128"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[1]",
+    "from": 2677,
+    "to": 2697
+   }
+  ],
+  "note": "",
+  "id": "B129"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[2]",
+    "from": 4468,
+    "to": 4486
+   }
+  ],
+  "note": "",
+  "id": "B130"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.AB.A[1]",
+    "from": 62424,
+    "to": 624240
+   }
+  ],
+  "note": "",
+  "id": "B131"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[1]",
+    "from": 1718,
+    "to": 1788
+   }
+  ],
+  "note": "",
+  "id": "B132"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[4]",
+    "from": 11787,
+    "to": 17187
+   }
+  ],
+  "note": "",
+  "id": "B133"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.AB.A[2]",
+    "from": 157344,
+    "to": 1573440
+   }
+  ],
+  "note": "",
+  "id": "B134"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NU.basic",
+    "from": "20170",
+    "to": "20110"
+   }
+  ],
+  "note": "",
+  "id": "B135"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "quebec.ei.maxPremium",
+    "from": "913.32",
+    "to": "913.23"
+   }
+  ],
+  "note": "",
+  "id": "B136"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NU.A[1]",
+    "from": 57252,
+    "to": 572520
+   }
+  ],
+  "note": "",
+  "id": "B137"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NS.KP[4]",
+    "from": 9608,
+    "to": 9605
+   }
+  ],
+  "note": "",
+  "id": "B138"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "federal.K[2]",
+    "from": 10508,
+    "to": 15008
+   }
+  ],
+  "note": "",
+  "id": "B139"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[1]",
+    "from": 2256,
+    "to": 22560
+   }
+  ],
+  "note": "",
+  "id": "B140"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "cpp.maxTotal",
+    "from": "4209.00",
+    "to": "4206.00"
+   }
+  ],
+  "note": "",
+  "id": "B141"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NS.A[3]",
+    "from": 100827,
+    "to": 100287
+   }
+  ],
+  "note": "",
+  "id": "B142"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[6]",
+    "from": 17681,
+    "to": 176810
+   }
+  ],
+  "note": "",
+  "id": "B143"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "federal.cea",
+    "from": "1540",
+    "to": "1520"
+   }
+  ],
+  "note": "",
+  "id": "B144"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NS.basic",
+    "from": "12350",
+    "to": "12305"
+   }
+  ],
+  "note": "",
+  "id": "B145"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "cpp.ympe",
+    "from": "76700",
+    "to": "767000"
+   }
+  ],
+  "note": "",
+  "id": "B146"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[3]",
+    "from": 8662,
+    "to": 2662
+   }
+  ],
+  "note": "",
+  "id": "B147"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "ei.rate",
+    "from": "0.0164",
+    "to": "0.1064"
+   }
+  ],
+  "note": "",
+  "id": "B148"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NT.KP[2]",
+    "from": 5384,
+    "to": 53840
+   }
+  ],
+  "note": "",
+  "id": "B149"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[2]",
+    "from": 4618,
+    "to": 4518
+   }
+  ],
+  "note": "",
+  "id": "B150"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.SK.A[1]",
+    "from": 55950,
+    "to": 55905
+   }
+  ],
+  "note": "",
+  "id": "B151"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "quebec.tax.basic",
+    "from": "19549",
+    "to": "195490"
+   }
+  ],
+  "note": "",
+  "id": "B152"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[3]",
+    "from": 7173,
+    "to": 4173
+   }
+  ],
+  "note": "",
+  "id": "B153"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.YT.KP[2]",
+    "from": 3843,
+    "to": 3834
+   }
+  ],
+  "note": "",
+  "id": "B154"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "quebec.tax.K[3]",
+    "from": 10795,
+    "to": 107950
+   }
+  ],
+  "note": "",
+  "id": "B155"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.SK.KP[1]",
+    "from": 1119,
+    "to": 1115
+   }
+  ],
+  "note": "",
+  "id": "B156"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[3]",
+    "from": 11579,
+    "to": 11597
+   }
+  ],
+  "note": "",
+  "id": "B157"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "changed",
+  "edits": [
+   {
+    "path": "provinces.NL.A[5]",
+    "from": 294734,
+    "to": 2947340
+   }
+  ],
+  "note": "",
+  "id": "B158"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "quebec.tax.T[2]",
+    "from": "0.24",
+    "to": "0.44"
+   }
+  ],
+  "note": "",
+  "id": "B159"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.AB.V[1]",
+    "from": "0.1000",
+    "to": "0.0100"
+   }
+  ],
+  "note": "",
+  "id": "B160"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.MB.V[1]",
+    "from": "0.1275",
+    "to": "1.275"
+   }
+  ],
+  "note": "",
+  "id": "B161"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.BC.V[3]",
+    "from": "0.1229",
+    "to": "0.1289"
+   }
+  ],
+  "note": "",
+  "id": "B162"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "quebec.qpp.baseRate",
+    "from": "0.0530",
+    "to": "0.0503"
+   }
+  ],
+  "note": "",
+  "id": "B163"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.BC.basic",
+    "from": "13216",
+    "to": "132160"
+   }
+  ],
+  "note": "",
+  "id": "B164"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "federal.R[1]",
+    "from": "0.2050",
+    "to": "0.9050"
+   }
+  ],
+  "note": "",
+  "id": "B165"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.YT.V[1]",
+    "from": "0.0900",
+    "to": "0.9000"
+   }
+  ],
+  "note": "",
+  "id": "B166"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NB.V[0]",
+    "from": "0.0940",
+    "to": "0.00940"
+   }
+  ],
+  "note": "",
+  "id": "B167"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[0]",
+    "from": 0,
+    "to": 1
+   }
+  ],
+  "note": "",
+  "id": "B168"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NT.V[1]",
+    "from": "0.0860",
+    "to": "0.0680"
+   }
+  ],
+  "note": "",
+  "id": "B169"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NB.A[0]",
+    "from": 0,
+    "to": 6
+   }
+  ],
+  "note": "",
+  "id": "B170"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "federal.R[4]",
+    "from": "0.3300",
+    "to": "0.3301"
+   }
+  ],
+  "note": "",
+  "id": "B171"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.BC.A[4]",
+    "from": 140430,
+    "to": 410430
+   }
+  ],
+  "note": "",
+  "id": "B172"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.AB.V[2]",
+    "from": "0.1200",
+    "to": "1.200"
+   }
+  ],
+  "note": "",
+  "id": "B173"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.ON.A[0]",
+    "from": 0,
+    "to": 2
+   }
+  ],
+  "note": "",
+  "id": "B174"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NL.V[0]",
+    "from": "0.0870",
+    "to": "0.0780"
+   }
+  ],
+  "note": "",
+  "id": "B175"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.ON.V[2]",
+    "from": "0.1116",
+    "to": "0.01116"
+   }
+  ],
+  "note": "",
+  "id": "B176"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.BC.V[6]",
+    "from": "0.2050",
+    "to": "0.7050"
+   }
+  ],
+  "note": "",
+  "id": "B177"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.AB.V[4]",
+    "from": "0.1400",
+    "to": "0.4100"
+   }
+  ],
+  "note": "",
+  "id": "B178"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.BC.A[3]",
+    "from": 115648,
+    "to": 1156480
+   }
+  ],
+  "note": "",
+  "id": "B179"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NL.V[6]",
+    "from": "0.2130",
+    "to": "0.2150"
+   }
+  ],
+  "note": "",
+  "id": "B180"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.AB.V[3]",
+    "from": "0.1300",
+    "to": "0.1030"
+   }
+  ],
+  "note": "",
+  "id": "B181"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NS.V[3]",
+    "from": "0.1750",
+    "to": "1.750"
+   }
+  ],
+  "note": "",
+  "id": "B182"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[0]",
+    "from": 0,
+    "to": 1
+   }
+  ],
+  "note": "",
+  "id": "B183"
+ },
+ {
+  "class": "B",
+  "kind": "swap",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NB.V[2]",
+    "from": "0.1600",
+    "to": "0.1060"
+   }
+  ],
+  "note": "",
+  "id": "B184"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.PE.A[2]",
+    "from": 65820,
+    "to": 6582
+   }
+  ],
+  "note": "",
+  "id": "B185"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.AB.rule.rateDen",
+    "from": 8,
+    "to": 5
+   }
+  ],
+  "note": "",
+  "id": "B186"
+ },
+ {
+  "class": "B",
+  "kind": "digit",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.MB.KP[0]",
+    "from": 0,
+    "to": 2
+   }
+  ],
+  "note": "",
+  "id": "B187"
+ },
+ {
+  "class": "B",
+  "kind": "shift",
+  "group": "unchanged",
+  "edits": [
+   {
+    "path": "provinces.NT.V[0]",
+    "from": "0.0590",
+    "to": "0.00590"
+   }
+  ],
+  "note": "",
+  "id": "B188"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NT.KP[1]",
+    "from": 1468,
+    "to": 1718
+   },
+   {
+    "path": "provinces.NU.KP[1]",
+    "from": 1718,
+    "to": 1468
+   }
+  ],
+  "id": "C189"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.V[1]",
+    "from": "0.1000",
+    "to": "0.1495"
+   },
+   {
+    "path": "provinces.NS.V[1]",
+    "from": "0.1495",
+    "to": "0.1000"
+   }
+  ],
+  "id": "C190"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.PE.V[1]",
+    "from": "0.1347",
+    "to": "0.1250"
+   },
+   {
+    "path": "provinces.SK.V[1]",
+    "from": "0.1250",
+    "to": "0.1347"
+   }
+  ],
+  "id": "C191"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.V[0]",
+    "from": "0.0800",
+    "to": "0.0879"
+   },
+   {
+    "path": "provinces.NS.V[0]",
+    "from": "0.0879",
+    "to": "0.0800"
+   }
+  ],
+  "id": "C192"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.V[2]",
+    "from": "0.1200",
+    "to": "0.1660"
+   },
+   {
+    "path": "provinces.PE.V[2]",
+    "from": "0.1660",
+    "to": "0.1200"
+   }
+  ],
+  "id": "C193"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[2]",
+    "from": 4008,
+    "to": 4316
+   },
+   {
+    "path": "provinces.SK.KP[2]",
+    "from": 4316,
+    "to": 4008
+   }
+  ],
+  "id": "C194"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[3]",
+    "from": 11579,
+    "to": 3917
+   },
+   {
+    "path": "provinces.NS.KP[3]",
+    "from": 3917,
+    "to": 11579
+   }
+  ],
+  "id": "C195"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NL.KP[4]",
+    "from": 11787,
+    "to": 18380
+   },
+   {
+    "path": "provinces.YT.KP[4]",
+    "from": 18380,
+    "to": 11787
+   }
+  ],
+  "id": "C196"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.MB.A[2]",
+    "from": 100000,
+    "to": 64160
+   },
+   {
+    "path": "provinces.NS.A[2]",
+    "from": 64160,
+    "to": 100000
+   }
+  ],
+  "id": "C197"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.BC.V[2]",
+    "from": "0.1050",
+    "to": "0.1600"
+   },
+   {
+    "path": "provinces.NB.V[2]",
+    "from": "0.1600",
+    "to": "0.1050"
+   }
+  ],
+  "id": "C198"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.A[2]",
+    "from": 157344,
+    "to": 107388
+   },
+   {
+    "path": "provinces.NB.A[2]",
+    "from": 107388,
+    "to": 157344
+   }
+  ],
+  "id": "C199"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[2]",
+    "from": 4468,
+    "to": 3843
+   },
+   {
+    "path": "provinces.YT.KP[2]",
+    "from": 3843,
+    "to": 4468
+   }
+  ],
+  "id": "C200"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NS.V[3]",
+    "from": "0.1750",
+    "to": "0.1216"
+   },
+   {
+    "path": "provinces.ON.V[3]",
+    "from": "0.1216",
+    "to": "0.1750"
+   }
+  ],
+  "id": "C201"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.A[1]",
+    "from": 62424,
+    "to": 46152
+   },
+   {
+    "path": "provinces.NL.A[1]",
+    "from": 46152,
+    "to": 62424
+   }
+  ],
+  "id": "C202"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NL.A[5]",
+    "from": 294734,
+    "to": 200000
+   },
+   {
+    "path": "provinces.PE.A[5]",
+    "from": 200000,
+    "to": 294734
+   }
+  ],
+  "id": "C203"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.KP[1]",
+    "from": 1248,
+    "to": 917
+   },
+   {
+    "path": "provinces.MB.KP[1]",
+    "from": 917,
+    "to": 1248
+   }
+  ],
+  "id": "C204"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.MB.A[1]",
+    "from": 47000,
+    "to": 55950
+   },
+   {
+    "path": "provinces.SK.A[1]",
+    "from": 55950,
+    "to": 47000
+   }
+  ],
+  "id": "C205"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NB.V[3]",
+    "from": "0.1950",
+    "to": "0.1405"
+   },
+   {
+    "path": "provinces.NT.V[3]",
+    "from": "0.1405",
+    "to": "0.1950"
+   }
+  ],
+  "id": "C206"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NT.KP[1]",
+    "from": 1468,
+    "to": 2256
+   },
+   {
+    "path": "provinces.ON.KP[1]",
+    "from": 2256,
+    "to": 1468
+   }
+  ],
+  "id": "C207"
+ },
+ {
+  "class": "C",
+  "kind": "between provinces",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.V[3]",
+    "from": "0.1300",
+    "to": "0.1150"
+   },
+   {
+    "path": "provinces.NU.V[3]",
+    "from": "0.1150",
+    "to": "0.1300"
+   }
+  ],
+  "id": "C208"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NU.A[1]",
+    "from": 57252,
+    "to": 114503
+   },
+   {
+    "path": "provinces.NU.A[2]",
+    "from": 114503,
+    "to": 57252
+   }
+  ],
+  "id": "C209"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.PE.V[4]",
+    "from": "0.1900",
+    "to": "0.2000"
+   },
+   {
+    "path": "provinces.PE.V[5]",
+    "from": "0.2000",
+    "to": "0.1900"
+   }
+  ],
+  "id": "C210"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.YT.A[2]",
+    "from": 120088,
+    "to": 186157
+   },
+   {
+    "path": "provinces.YT.A[3]",
+    "from": 186157,
+    "to": 120088
+   }
+  ],
+  "id": "C211"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "federal.R[3]",
+    "from": "0.2900",
+    "to": "0.3300"
+   },
+   {
+    "path": "federal.R[4]",
+    "from": "0.3300",
+    "to": "0.2900"
+   }
+  ],
+  "id": "C212"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.BC.V[5]",
+    "from": "0.1680",
+    "to": "0.2050"
+   },
+   {
+    "path": "provinces.BC.V[6]",
+    "from": "0.2050",
+    "to": "0.1680"
+   }
+  ],
+  "id": "C213"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "quebec.tax.T[0]",
+    "from": "0.14",
+    "to": "0.19"
+   },
+   {
+    "path": "quebec.tax.T[1]",
+    "from": "0.19",
+    "to": "0.14"
+   }
+  ],
+  "id": "C214"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NU.KP[1]",
+    "from": 1718,
+    "to": 4008
+   },
+   {
+    "path": "provinces.NU.KP[2]",
+    "from": 4008,
+    "to": 1718
+   }
+  ],
+  "id": "C215"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.BC.V[0]",
+    "from": "0.0560",
+    "to": "0.0770"
+   },
+   {
+    "path": "provinces.BC.V[1]",
+    "from": "0.0770",
+    "to": "0.0560"
+   }
+  ],
+  "id": "C216"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NS.V[0]",
+    "from": "0.0879",
+    "to": "0.1495"
+   },
+   {
+    "path": "provinces.NS.V[1]",
+    "from": "0.1495",
+    "to": "0.0879"
+   }
+  ],
+  "id": "C217"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.BC.KP[1]",
+    "from": 1058,
+    "to": 3878
+   },
+   {
+    "path": "provinces.BC.KP[2]",
+    "from": 3878,
+    "to": 1058
+   }
+  ],
+  "id": "C218"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.V[0]",
+    "from": "0.0800",
+    "to": "0.1000"
+   },
+   {
+    "path": "provinces.AB.V[1]",
+    "from": "0.1000",
+    "to": "0.0800"
+   }
+  ],
+  "id": "C219"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.ON.V[3]",
+    "from": "0.1216",
+    "to": "0.1316"
+   },
+   {
+    "path": "provinces.ON.V[4]",
+    "from": "0.1316",
+    "to": "0.1216"
+   }
+  ],
+  "id": "C220"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.BC.V[4]",
+    "from": "0.1470",
+    "to": "0.1680"
+   },
+   {
+    "path": "provinces.BC.V[5]",
+    "from": "0.1680",
+    "to": "0.1470"
+   }
+  ],
+  "id": "C221"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.ON.A[2]",
+    "from": 110049,
+    "to": 150000
+   },
+   {
+    "path": "provinces.ON.A[3]",
+    "from": 150000,
+    "to": 110049
+   }
+  ],
+  "id": "C222"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.ON.KP[2]",
+    "from": 4468,
+    "to": 5968
+   },
+   {
+    "path": "provinces.ON.KP[3]",
+    "from": 5968,
+    "to": 4468
+   }
+  ],
+  "id": "C223"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.YT.A[3]",
+    "from": 186157,
+    "to": 500000
+   },
+   {
+    "path": "provinces.YT.A[4]",
+    "from": 500000,
+    "to": 186157
+   }
+  ],
+  "id": "C224"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.NB.KP[2]",
+    "from": 4618,
+    "to": 11579
+   },
+   {
+    "path": "provinces.NB.KP[3]",
+    "from": 11579,
+    "to": 4618
+   }
+  ],
+  "id": "C225"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.AB.V[1]",
+    "from": "0.1000",
+    "to": "0.1200"
+   },
+   {
+    "path": "provinces.AB.V[2]",
+    "from": "0.1200",
+    "to": "0.1000"
+   }
+  ],
+  "id": "C226"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "provinces.BC.A[3]",
+    "from": 115648,
+    "to": 140430
+   },
+   {
+    "path": "provinces.BC.A[4]",
+    "from": 140430,
+    "to": 115648
+   }
+  ],
+  "id": "C227"
+ },
+ {
+  "class": "C",
+  "kind": "neighbouring entries",
+  "note": "",
+  "edits": [
+   {
+    "path": "federal.K[3]",
+    "from": 16092,
+    "to": 26701
+   },
+   {
+    "path": "federal.K[4]",
+    "from": 26701,
+    "to": 16092
+   }
+  ],
+  "id": "C228"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "quebec.qpp.rate",
+    "from": "0.0630",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D229"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "cpp.rate",
+    "from": "0.0575",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D230"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "quebec.ei.maxPremium",
+    "from": "913.32",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D231"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "quebec.qpip.maxPremium",
+    "from": "455.80",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D232"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "cpp.rate2",
+    "from": "0.04",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D233"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.reductionBase",
+    "from": "306",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D234"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "provinces.BC.basic",
+    "from": "13216",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D235"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "provinces.NS.basic",
+    "from": "12350",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D236"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "provinces.AB.basic",
+    "from": "23225",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D237"
+ },
+ {
+  "class": "D",
+  "kind": "amount left out",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.surtax2",
+    "from": "7603",
+    "to": null
+   }
+  ],
+  "note": "",
+  "id": "D238"
+ }
+]

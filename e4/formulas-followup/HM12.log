@@ -1,0 +1,8 @@
+✖ [119/129] Building TaxLean.Editions.Jan2027.SlowMonthly (90s)
+error: Lean exited with code 137
+✖ [121/129] Building TaxLean.Editions.Jan2027.SlowWeekly (117s)
+error: Lean exited with code 137
+✖ [123/129] Building TaxLean.Editions.Jan2027.SlowSemiMonthly (117s)
+error: Lean exited with code 137
+Some required targets logged failures:
+error: build failed

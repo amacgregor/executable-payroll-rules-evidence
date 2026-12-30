@@ -1,0 +1,54 @@
+{
+ "editions": [
+  "2024-01",
+  "2025-01",
+  "2025-07",
+  "2026-01",
+  "2026-07",
+  "2027-01"
+ ],
+ "pdoc raw entries": {
+  "recorded": 4052,
+  "answered, compared": 3868,
+  "answered, not explained (knownDifference)": 23,
+  "refused: PDOC gave an error": 128,
+  "refused: no amounts returned": 33
+ },
+ "pdoc compared cases (vectors)": 3868,
+ "pdoc cases that need a named difference": 1029,
+ "webras compared cases": 93,
+ "webras cases that need a named difference": 43,
+ "compared, both calculators": 3961,
+ "need a named difference, both": 1072,
+ "answered by a calculator, both": 3984,
+ "reproduced of answered": "3961 of 3984",
+ "named differences in disagreements.json": 20,
+ "named differences used by a compared case": [
+  "bcReductionBeforeHD",
+  "bonusRoundedApart",
+  "bonusStepCredit",
+  "commissionCredit",
+  "commissionCsa",
+  "creditByEarnings",
+  "employerQpip",
+  "fullWorkers",
+  "hsfRounding",
+  "moveCredit",
+  "moveEi",
+  "noBonusCppUnderExemption",
+  "noFlatLump",
+  "oneCent",
+  "peiThreshold",
+  "qppToZero",
+  "retroSpread",
+  "retroYukon",
+  "webrasRounding",
+  "wholePay"
+ ],
+ "summary.json agrees": {
+  "pdoc cases": true,
+  "pdoc differing": true,
+  "webras cases": true,
+  "webras differing": true
+ }
+}

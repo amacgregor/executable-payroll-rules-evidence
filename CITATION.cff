@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these scripts or results, please cite them as below."
+type: dataset
+title: "Evidence for Executable Payroll Rules: A Formally Checked Reference for Canadian Payroll"
+abstract: "The scripts, frozen plans and raw results behind the evaluation in the paper: seeded errors in amounts, rules and formulas of a Lean 4 specification of Canada's payroll deduction formulas, one replayed edition update, and the same errors seeded in a downstream library."
+authors:
+  - family-names: MacGregor
+    given-names: Allan
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/amacgregor/executable-payroll-rules-evidence"
+keywords:
+  - Lean 4
+  - formal verification
+  - mutation testing
+  - payroll
+  - rules as code

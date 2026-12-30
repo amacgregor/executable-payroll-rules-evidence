@@ -1,0 +1,7 @@
+repo: employment
+commit: 708e210f214a8fd3bf0451e7462aefc4a6b1abbb
+date: 2026-12-29T19:02:29Z
+toolchain file: leanprover/lean4:v4.37.0
+lean: Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+python: Python 3.12.11
+host: Linux 6.8.0-163-generic x86_64

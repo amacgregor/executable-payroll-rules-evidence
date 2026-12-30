@@ -1,0 +1,8 @@
+2024-01.json: 115 amounts match the documents, in 158 places
+2025-01.json: 118 amounts match the documents, in 161 places
+2025-07.json: 117 amounts match the documents, in 148 places
+2026-01.json: 117 amounts match the documents, in 160 places
+2026-07.json: 117 amounts match the documents, in 147 places
+2027-01.json: 117 amounts match the documents, in 160 places
+2027-07.json:
+  't4127-2027-07' isn't in printed/. Save the document and run scripts/parse_sources.py

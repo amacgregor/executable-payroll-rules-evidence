@@ -1,0 +1,4 @@
+✖ [113/129] Building TaxLean.Editions.Jan2027.Slow (206s)
+error: Lean exited with code 137
+Some required targets logged failures:
+error: build failed

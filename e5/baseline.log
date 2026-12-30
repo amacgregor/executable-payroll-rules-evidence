@@ -1,0 +1,190 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.24s
+     Running unittests src/lib.rs (target/debug/deps/payroll_ca-34cb98405abd2682)
+
+running 19 tests
+test rules::payroll_tax::tests::no_jump ... ok
+test arith::tests::cent_up_keeps_a_positive_amount ... ok
+test rules::payroll_tax::tests::associated_employers_for_part_of_a_year ... ok
+test rules::pier::tests::the_examples_for_2026 ... ok
+test arith::tests::the_table_in_the_guide ... ok
+test rules::clergy::tests::cra_examples ... ok
+test rules::payroll_tax::tests::published_examples ... ok
+test rules::payroll_tax::tests::ontario_jump ... ok
+test rules::pier::tests::the_examples_of_t4001 ... ok
+test rules::rl1::tests::the_training_example ... ok
+test rules::self_employed::tests::a_week_has_a_maximum ... ok
+test rules::pier::tests::with_nothing_in_quebec ... ok
+test rules::pspa::tests::guide_examples ... ok
+test rules::rl1::tests::labour_pay_is_the_forms ... ok
+test rules::rl1::tests::rz_codes ... ok
+test rules::rl1::tests::the_labour_maximum_is_workers_compensations ... ok
+test rules::t4::tests::the_slips_share_the_maximums ... ok
+test rules::self_employed::tests::the_examples ... ok
+test rules::t4::tests::the_summary_balances ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/clergy.rs (target/debug/deps/clergy-8d5543efd55177c8)
+
+running 2 tests
+test cases ... ok
+test errors ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/differential.rs (target/debug/deps/differential-1cd01423fad476f5)
+
+running 1 test
+test agrees_with_the_oracle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.87s
+
+     Running tests/differential_year_end.rs (target/debug/deps/differential_year_end-f38843e2d0b75f94)
+
+running 4 tests
+test review_agrees_with_the_oracle ... ok
+test t4_summary_agrees_with_the_oracle ... ok
+test rl1_summary_agrees_with_the_oracle ... ok
+test slips_agree_with_the_oracle ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.96s
+
+     Running tests/differential_yearly.rs (target/debug/deps/differential_yearly-4095e7ce805690de)
+
+running 4 tests
+test territorial_agrees_with_the_oracle ... ok
+test payroll_tax_agrees_with_the_oracle ... ok
+test clergy_agrees_with_the_oracle ... ok
+test pspa_agrees_with_the_oracle ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.24s
+
+     Running tests/editions.rs (target/debug/deps/editions-6d0cb7fe1d388b59)
+
+running 2 tests
+test every_edition_has_a_name ... ok
+test every_date_in_editions_json ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/payroll_tax.rs (target/debug/deps/payroll_tax-e4cc605d921a2f44)
+
+running 4 tests
+test territorial_cases ... ok
+test territorial_errors ... ok
+test errors ... ok
+test cases ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/pension.rs (target/debug/deps/pension-f18d0d8c5add0521)
+
+running 2 tests
+test errors ... ok
+test cases ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/per_pay.rs (target/debug/deps/per_pay-2eb37e8d7e76cdc9)
+
+running 14 tests
+test errors ... ok
+test edition_2025_01 ... ok
+test edition_2026_07 ... ok
+test edition_2025_07 ... ok
+test quebec_rules ... ok
+test reference_has_every_field ... ok
+test formula_claims ... ok
+test lump_alone ... ok
+test quebec_webras ... ok
+test edition_2026_01 ... ok
+test edition_2024_01 ... ok
+test employer ... ok
+test t4127_only ... ok
+test edition_2027_01 ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+
+     Running tests/review.rs (target/debug/deps/review-4f61b5b850b5bb99)
+
+running 5 tests
+test quebec_has_ei_only ... ok
+test refusals ... ok
+test the_employer_owes_both_shares ... ok
+test pier_errors ... ok
+test pier ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/slips.rs (target/debug/deps/slips-856657627c943e2f)
+
+running 11 tests
+test from_pay_field_by_field ... ok
+test from_pay_with_whole_cents ... ok
+test from_pay_after_a_move ... ok
+test refusals ... ok
+test a_slip_for_each_province ... ok
+test from_pay_with_bonuses ... ok
+test work_abroad ... ok
+test t4_errors ... ok
+test from_pay_under_the_maximums ... ok
+test from_pay_at_the_maximums ... ok
+test t4 ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+
+     Running tests/summary.rs (target/debug/deps/summary-e88a1bb0923d1b97)
+
+running 8 tests
+test labour_standards_by_employee ... ok
+test refusals ... ok
+test t4_summary_errors ... ok
+test the_rl1_summary_adds_up ... ok
+test rl1_summary_errors ... ok
+test the_t4_summary_balances ... ok
+test t4_summary ... ok
+test rl1_summary ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+   Doc-tests payroll_ca
+
+running 35 tests
+test src/lib.rs - guide (line 136) ... ok
+test src/clergy.rs - clergy (line 6) ... ok
+test src/lib.rs - (line 11) ... ok
+test src/arith.rs - arith::round_div (line 7) ... ok
+test src/lib.rs - Readme (line 200) ... ok
+test src/lib.rs - Readme (line 141) ... ok
+test src/lib.rs - guide (line 112) ... ok
+test src/builder.rs - builder::RequestBuilder (line 10) ... ok
+test src/lib.rs - guide (line 163) ... ok
+test src/lib.rs - guide (line 206) ... ok
+test src/lib.rs - guide (line 225) ... ok
+test src/lib.rs - guide (line 176) ... ok
+test src/lib.rs - guide (line 278) ... ok
+test src/lib.rs - guide (line 266) ... ok
+test src/lib.rs - guide (line 249) ... ok
+test src/lib.rs - guide (line 190) ... ok
+test src/lib.rs - guide (line 343) ... ok
+test src/lib.rs - guide (line 296) ... ok
+test src/lib.rs - guide (line 370) ... ok
+test src/lib.rs - guide (line 391) ... ok
+test src/lib.rs - guide (line 408) ... ok
+test src/lib.rs - guide (line 427) ... ok
+test src/lib.rs - guide (line 441) ... ok
+test src/payroll.rs - payroll::calculate (line 1298) ... ok
+test src/lib.rs - guide (line 456) ... ok
+test src/payroll_tax.rs - payroll_tax::Employer (line 48) ... ok
+test src/payroll_tax.rs - payroll_tax::TerritorialYear (line 176) ... ok
+test src/pension.rs - pension::PastService (line 68) ... ok
+test src/pension.rs - pension (line 10) ... ok
+test src/payroll_tax.rs - payroll_tax (line 6) ... ok
+test src/review.rs - review (line 7) ... ok
+test src/summary.rs - summary (line 20) ... ok
+test src/slips.rs - slips (line 6) ... ok
+test src/summary.rs - summary (line 6) ... ok
+test src/slips.rs - slips::YearPay::from_pay (line 306) ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.08s
+

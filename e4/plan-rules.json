@@ -1,0 +1,376 @@
+[
+ {
+  "class": "E",
+  "kind": "rule change put back",
+  "edition": "2025-01",
+  "edits": [
+   {
+    "path": "provinces.MB.claim.kind",
+    "to": "fixed",
+    "from": "slide"
+   }
+  ],
+  "note": "",
+  "id": "ER00"
+ },
+ {
+  "class": "E",
+  "kind": "rule change put back",
+  "edition": "2025-01",
+  "edits": [
+   {
+    "path": "creditFloor",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "ER01"
+ },
+ {
+  "class": "E",
+  "kind": "rule change put back",
+  "edition": "2025-01",
+  "edits": [
+   {
+    "path": "quebec.tax.workersByPeriod",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "ER02"
+ },
+ {
+  "class": "E",
+  "kind": "rule change put back",
+  "edition": "2025-07",
+  "edits": [
+   {
+    "path": "provinces.AB.rule.kind",
+    "to": "plain",
+    "from": "alberta"
+   }
+  ],
+  "note": "",
+  "id": "ER03"
+ },
+ {
+  "class": "E",
+  "kind": "rule change put back",
+  "edition": "2025-07",
+  "edits": [
+   {
+    "path": "provinces.NS.claim.kind",
+    "to": "slide",
+    "from": "fixed"
+   }
+  ],
+  "note": "",
+  "id": "ER04"
+ },
+ {
+  "class": "E",
+  "kind": "new bracket left out",
+  "edition": "2026-07",
+  "edits": [
+   {
+    "path": "provinces.PE.A[5]",
+    "to": null,
+    "from": 200000
+   },
+   {
+    "path": "provinces.PE.KP[5]",
+    "to": null,
+    "from": 10464
+   },
+   {
+    "path": "provinces.PE.V[5]",
+    "to": null,
+    "from": "0.2100"
+   }
+  ],
+  "note": "",
+  "id": "ER05"
+ },
+ {
+  "class": "G",
+  "kind": "province rule",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "provinces.AB.rule.kind",
+    "to": "plain",
+    "from": "alberta"
+   }
+  ],
+  "note": "",
+  "id": "GR06"
+ },
+ {
+  "class": "G",
+  "kind": "province rule",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "provinces.BC.rule.kind",
+    "to": "plain",
+    "from": "bc"
+   }
+  ],
+  "note": "",
+  "id": "GR07"
+ },
+ {
+  "class": "G",
+  "kind": "province rule",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "provinces.ON.rule.kind",
+    "to": "plain",
+    "from": "ontario"
+   }
+  ],
+  "note": "",
+  "id": "GR08"
+ },
+ {
+  "class": "G",
+  "kind": "province rule",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "provinces.YT.rule.kind",
+    "to": "plain",
+    "from": "yukon"
+   }
+  ],
+  "note": "",
+  "id": "GR09"
+ },
+ {
+  "class": "G",
+  "kind": "province claim rule",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "provinces.MB.claim.kind",
+    "to": "fixed",
+    "from": "slide"
+   }
+  ],
+  "note": "",
+  "id": "GR10"
+ },
+ {
+  "class": "G",
+  "kind": "province claim rule",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "provinces.YT.claim.kind",
+    "to": "fixed",
+    "from": "federal"
+   }
+  ],
+  "note": "",
+  "id": "GR11"
+ },
+ {
+  "class": "G",
+  "kind": "rule switch",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "creditFloor",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR12"
+ },
+ {
+  "class": "G",
+  "kind": "rule switch",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "quebec.tax.workersByPeriod",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR13"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "calculator.ceilingCredit",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR14"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "calculator.bonusCppFloor",
+    "to": "ignored",
+    "from": "baseShare"
+   }
+  ],
+  "note": "",
+  "id": "GR15"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "calculator.bonusCppFloor",
+    "to": "whole",
+    "from": "baseShare"
+   }
+  ],
+  "note": "",
+  "id": "GR16"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "calculator.bonusInCppCeiling",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR17"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "calculator.bonusEiPerPeriod",
+    "to": true,
+    "from": false
+   }
+  ],
+  "note": "",
+  "id": "GR18"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting",
+  "edition": "2027-01",
+  "edits": [
+   {
+    "path": "calculator.commissionCppFloor",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR19"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting put back",
+  "edition": "2025-01",
+  "edits": [
+   {
+    "path": "calculator.bonusCppFloor",
+    "to": "whole",
+    "from": "ignored"
+   }
+  ],
+  "note": "",
+  "id": "GR20"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting put back",
+  "edition": "2025-01",
+  "edits": [
+   {
+    "path": "calculator.ceilingCredit",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR21"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting put back",
+  "edition": "2025-07",
+  "edits": [
+   {
+    "path": "calculator.bonusInCppCeiling",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR22"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting put back",
+  "edition": "2025-07",
+  "edits": [
+   {
+    "path": "calculator.commissionCppFloor",
+    "to": false,
+    "from": true
+   }
+  ],
+  "note": "",
+  "id": "GR23"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting put back",
+  "edition": "2026-01",
+  "edits": [
+   {
+    "path": "calculator.bonusCppFloor",
+    "to": "ignored",
+    "from": "baseShare"
+   }
+  ],
+  "note": "",
+  "id": "GR24"
+ },
+ {
+  "class": "G",
+  "kind": "calculator setting put back",
+  "edition": "2026-01",
+  "edits": [
+   {
+    "path": "calculator.bonusEiPerPeriod",
+    "to": true,
+    "from": false
+   }
+  ],
+  "note": "",
+  "id": "GR25"
+ }
+]

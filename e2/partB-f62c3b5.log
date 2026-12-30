@@ -1,0 +1,283 @@
+E2 part B again: add an edition 2027-07 by steps 2 to 7 of docs/maintaining.md, in a clone of lean-payroll-ca@f62c3b5b9c01aef3c3681799b7d354786d2f768f. Started 2026-12-30T13:51:43Z.
+No July 2027 document exists, so step 1 has no input.
+
+### Step 2: copy the newest edition, set name and effective
+amounts/2027-07.json written: the amounts of 2027-01, name jul2027, effective 2027-07-01
+
+### Step 3: the amounts check with no document for the new edition, then generate the Lean amounts
+$ python3 scripts/check_amounts.py
+    't4127-2027-07' isn't in printed/. Save the document and run scripts/parse_sources.py
+exit 1   (0 s)
+
+$ python3 scripts/gen_amounts.py
+  2024-01.json -> Jan2024
+  2025-01.json -> Jan2025
+  2025-07.json -> Jul2025
+  2026-01.json -> Jan2026
+  2026-07.json -> Jul2026
+  2027-01.json -> Jan2027
+  2027-07.json -> Jul2027
+exit 0   (0 s)
+
+$ python3 scripts/check_pdoc.py
+    jul2027 isn't in `editions` in TaxLean/Editions.lean, so the rules don't serve it
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### Step 4: every edit the step lists, and nothing else
+  done: copy Verified.lean and change the names
+  done: TaxLean/Editions.lean: import its Amounts
+  done: TaxLean/Editions.lean: add it to `editions`
+  done: TaxLean.lean: import its Verified
+  done: TaxLean/Editions/QuebecTax.lean: add table_<name>
+  done: TaxLean/Editions/Quebec.lean: add verified_<name>
+  done: TaxLean/Editions/Employer.lean: add verified_<name>
+  done: TaxLean/Claims.lean: import its Verified, and add a case to editions_verified
+$ git status --short
+  M TaxLean.lean
+   M TaxLean/Claims.lean
+   M TaxLean/Editions.lean
+   M TaxLean/Editions/Employer.lean
+   M TaxLean/Editions/Quebec.lean
+   M TaxLean/Editions/QuebecTax.lean
+  ?? TaxLean/Editions/Jul2027/
+  ?? amounts/2027-07.json
+exit 0   (0 s)
+
+### Step 5: lake build
+$ lake build TaxLean oracle
+  ✔ [152/177] Built TaxLean.Pier (6.4s)
+  ✔ [155/177] Built TaxLean.Editions.Employer (9.2s)
+  ✔ [157/177] Built TaxLean.T4 (3.5s)
+  ✔ [160/177] Built TaxLean.Editions.QuebecWebras (11s)
+  ✔ [162/177] Built TaxLean.RL1 (1.6s)
+  ✔ [165/177] Built TaxLean.Editions.QuebecTax (12s)
+  ✔ [167/177] Built Oracle (2.6s)
+  ✔ [170/177] Built oracle:exe (1.1s)
+  ✔ [171/177] Built TaxLean.Editions.Jul2027.Verified (30s)
+  ✔ [173/177] Built TaxLean.Claims (387ms)
+  ✔ [175/177] Built TaxLean (238ms)
+  Build completed successfully (177 jobs).
+exit 0   (31 s)
+
+### Step 6: no PDOC results exist for 2027-07. Generate the PDOC tests anyway, then the new check
+$ python3 scripts/gen_pdoc_tests.py
+  2024-01 589 cases, 24 skipped
+  2025-01 359 cases, 10 skipped
+  2025-07 360 cases, 14 skipped
+  2026-01 551 cases, 11 skipped
+  2026-07 247 cases, 6 skipped
+  2027-01 1762 cases, 119 skipped
+exit 0   (0 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### Step 7: raise the second number of specVersion, build the oracle, export the vectors
+$ lake build oracle
+  ✔ [115/118] Built Oracle (1.0s)
+  ✔ [117/118] Built Oracle:c.o (4.2s)
+  ✔ [118/118] Built oracle:exe (859ms)
+  Build completed successfully (118 jobs).
+exit 0   (7 s)
+
+$ python3 scripts/export_vectors.py
+  quebec-webras 93 vectors
+  quebec-rules 1176 vectors
+  lump-alone 364 vectors
+  employer 752 vectors
+  payroll-tax 1023 vectors
+  pier 546 vectors
+  t4 511 vectors
+  t4-summary 45 vectors
+  rl1-summary 248 vectors
+  clergy 63 vectors
+  territorial 70 vectors
+  pspa 172 vectors
+exit 0   (186 s)
+
+### Step 7, second part: the counts in docs/readiness.json (the procedure now lists this)
+$ python3 scripts/readiness.py --check
+  validation error: domains[0].items[18].counts[0] mismatch in vectors/summary.json: expected 552, got 644
+  validation error: domains[0].items[19].counts[0] mismatch in vectors/summary.json: expected 1008, got 1176
+exit 1   (0 s)
+
+  2 counts in docs/readiness.json set to what vectors/summary.json has
+$ python3 scripts/readiness.py --check
+  readiness.json OK: lean-payroll-ca — 97.8% (49/53 items, 0 open)
+exit 0   (1 s)
+
+Files changed or added by steps 2 to 7:
+$ git status --short
+  M Oracle.lean
+   M TaxLean.lean
+   M TaxLean/Claims.lean
+   M TaxLean/Editions.lean
+   M TaxLean/Editions/Employer.lean
+   M TaxLean/Editions/Quebec.lean
+   M TaxLean/Editions/QuebecTax.lean
+   M docs/readiness.json
+   M vectors/amounts.json
+   M vectors/disagreements.json
+   M vectors/editions.json
+   M vectors/employer.jsonl
+   M vectors/formula-claims.jsonl
+   M vectors/lump-alone.jsonl
+   M vectors/quebec-rules.jsonl
+   M vectors/quebec-webras.jsonl
+   M vectors/summary.json
+   M vectors/t4127-only.jsonl
+  ?? TaxLean/Editions/Jul2027/
+  ?? amounts/2027-07.json
+exit 0   (0 s)
+
+## The repository's CI steps on the clone with the edition 2027-07 (no document, no calculator results)
+The changes are committed in the scratch clone first, as a pull request would have them; CI's two "up to date" steps compare with the commit.
+$ git add -A && git commit -q -m 'E2 part B: edition 2027-07 with no document and no calculator results (scratch only)' && git log --oneline | head -1
+  9b814c2 E2 part B: edition 2027-07 with no document and no calculator results (scratch only)
+exit 0   (0 s)
+
+step	exit	seconds
+01-no-unfinished-ci	0	0
+01b-no-unfinished-strict	0	0
+02-proofs-use-the-list-of-editions	0	0
+03-generated-up-to-date	1	0
+04-amounts-match-documents	1	0
+05-every-edition-has-pdoc-results	1	1
+06-lake-build	0	3
+07-lint-defaults	0	1
+08-vectors-up-to-date	1	174
+09-test-oracle	0	3
+10-check-schemas	0	4
+11-readiness	0	0
+
+$ echo '{"edition":"2027-07","province":"ON","P":26,"I":200000}' | .lake/build/bin/oracle | cut -c1-160
+  {"A":5151510,"C":10726,"C2":0,"EI":3280,"F5":1865,"K1":236306,"K1P":66968,"K2":44192,"K2P":15941,"K4":21560,"K4P":0,"K5P":0,"S":0,"T1":419153,"T2":237242,"T3":4
+exit 0   (0 s)
+
+## The stand-in document of the first run: printed/t4127-2027-07.json written by hand with no amounts. Not a real document.
+$ python3 scripts/check_amounts.py
+  printed/t4127-2027-07.json: docs/sources.md gives no checksum for its document, 't4127-2027-07.txt'
+  printed/t4127-2027-07.json: no amounts. parse_sources.py always finds some
+exit 1   (0 s)
+
+## A forged document: the same file with one amount copied from the January file, and a checksum line added to docs/sources.md for it. Not a real document.
+$ python3 scripts/check_amounts.py
+  2024-01.json: 115 amounts match the documents, in 158 places
+  2025-01.json: 118 amounts match the documents, in 161 places
+  2025-07.json: 117 amounts match the documents, in 148 places
+  2026-01.json: 117 amounts match the documents, in 160 places
+  2026-07.json: 117 amounts match the documents, in 147 places
+  2027-01.json: 117 amounts match the documents, in 160 places
+  2027-07.json: 117 amounts match the documents, in 160 places
+exit 0   (0 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+$ git checkout -q -- docs/sources.md && rm printed/t4127-2027-07.json && git status --short
+  M  TaxLean/Editions/QuebecWebras.lean
+exit 0   (0 s)
+
+## Step 4, one listed edit left out at a time: does the build fail? (from the committed state with every edit made)
+### left out: copy Verified.lean and change the names
+$ lake build TaxLean oracle
+  ✖ [103/177] Running TaxLean.Editions.Jul2027.Verified
+  error: no such file or directory (error code: 2)
+  ✖ [105/177] Running TaxLean.Claims
+  error: TaxLean/Claims.lean: bad import 'TaxLean.Editions.Jul2027.Verified'
+  ✖ [133/177] Running TaxLean
+  error: TaxLean.lean: bad import 'TaxLean.Claims'
+exit 1   (0 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean.lean: import its Verified
+$ lake build TaxLean oracle
+    [apply] _h
+  
+  Note: This linter can be disabled with `set_option linter.unusedVariables false`
+  ✔ [173/177] Built TaxLean.Editions.QuebecWebras (3.5s)
+  ✔ [175/177] Built TaxLean (195ms)
+  Build completed successfully (177 jobs).
+exit 0   (4 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean/Editions/QuebecTax.lean: add table_<name>
+$ lake build TaxLean oracle
+  ✖ [173/177] Building TaxLean.Claims (321ms)
+  error: TaxLean/Claims.lean:213:29: Unknown identifier `QuebecTax.table_jul2027`
+  error: build failed
+exit 1   (6 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean/Editions/Quebec.lean: add verified_<name>
+$ lake build TaxLean oracle
+  ✖ [173/177] Building TaxLean.Claims (442ms)
+  error: TaxLean/Claims.lean:213:54: Unknown identifier `Quebec.verified_jul2027`
+  error: build failed
+exit 1   (10 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean/Editions/Employer.lean: add verified_<name>
+$ lake build TaxLean oracle
+  ✖ [173/177] Building TaxLean.Claims (820ms)
+  error: TaxLean/Claims.lean:213:79: Unknown identifier `Employer.verified_jul2027`
+  error: build failed
+exit 1   (6 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean/Claims.lean: import its Verified, and add a case to editions_verified
+$ lake build TaxLean oracle
+  ✖ [173/177] Building TaxLean.Claims (563ms)
+  error: TaxLean/Claims.lean:205:47: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  error: build failed
+exit 1   (7 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean/Editions.lean: import its Amounts
+$ lake build TaxLean oracle
+  ✖ [146/176] Building TaxLean.Editions (510ms)
+  error: TaxLean/Editions.lean:20:86: Unknown identifier `jul2027`
+  error: TaxLean/Editions.lean:28:81: Tactic `decide` failed to reduce
+  error: TaxLean/Editions.lean:29:81: Tactic `decide` failed to reduce
+  error: TaxLean/Editions.lean:30:82: Tactic `decide` failed to reduce
+  error: TaxLean/Editions.lean:31:81: Tactic `decide` failed to reduce
+exit 1   (1 s)
+
+$ python3 scripts/check_pdoc.py
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+### left out: TaxLean/Editions.lean: add it to `editions`
+$ lake build TaxLean oracle
+  ✖ [169/177] Building TaxLean.Claims (649ms)
+  error: TaxLean/Claims.lean:213:2: No goals to be solved
+  error: build failed
+exit 1   (18 s)
+
+$ python3 scripts/check_pdoc.py
+    jul2027 isn't in `editions` in TaxLean/Editions.lean, so the rules don't serve it
+    no PDOC results in pdoc/2027-07/ that the build compares
+exit 1   (0 s)
+
+Finished 2026-12-30T13:59:28Z.

@@ -1,0 +1,9 @@
+library payroll-ca-rs@826775250419a161425243154db444d36902b6bd
+reference vectors and oracle from lean-payroll-ca@9b64a2f3678eefe2f8d6ace69ec4a746c06042cd (vectors/, amounts/ and TaxLean/ identical to the library's pinned v5.1.2, 688d318: git diff is empty)
+plan sha256 f94876edc601d07ba5ff786711c3a093a9287f301c3bf459cbdaf81ea8eda149 frozen 2026-12-29T21:10:17Z
+cargo 1.96.1 (356927216 2026-06-26)
+baseline exit 0 at 2026-12-29T21:13:59Z; oracle comparison on, PAYROLL_DIFF_SEED=1, 20,000 requests (the default)
+baseline failed: stopping
+note: the first start stopped at 2026-12-29T21:14:37Z because the stop condition matched tests named 'errors'; the baseline itself passed. Condition changed to the exit code and the run started again. No seed had run.
+baseline exit 0 at 2026-12-29T21:15:23Z; oracle comparison on, PAYROLL_DIFF_SEED=1, 20,000 requests (the default)
+finished 2026-12-29T22:59:45Z: 239 results

@@ -1,0 +1,13 @@
+step	exit	seconds
+01-no-unfinished-ci	0	0
+01b-no-unfinished-strict	0	0
+02-proofs-use-the-list-of-editions	0	0
+03-generated-up-to-date	0	0
+04-amounts-match-documents	0	0
+05-every-edition-has-pdoc-results	0	0
+06-lake-build	0	363
+07-lint-defaults	0	1
+08-vectors-up-to-date	0	181
+09-test-oracle	0	3
+10-check-schemas	0	5
+11-readiness	0	1

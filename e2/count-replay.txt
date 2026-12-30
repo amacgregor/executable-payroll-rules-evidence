@@ -1,0 +1,5 @@
+values in the file, without its name, date and source notes: 301
+typed: 270 (238 from T4127, 32 in the Quebec block)
+typed and different from the repository's file: 0
+not typed (settings, such as which rule a province uses): 31
+changed since July 2026: 129, of which typed: 129

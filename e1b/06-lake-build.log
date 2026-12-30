@@ -1,0 +1,176 @@
+✔ [4/172] Built TaxLean.Basic (540ms)
+✔ [6/172] Built TaxLean.Basic:c.o (265ms)
+✔ [7/172] Built TaxLean.Clergy (819ms)
+✔ [9/172] Built TaxLean.Pension (1.2s)
+✔ [11/172] Built TaxLean.SelfEmployed (1.3s)
+✔ [13/172] Built TaxLean.Clergy:c.o (531ms)
+✔ [14/172] Built TaxLean.SelfEmployed:c.o (282ms)
+✔ [15/172] Built TaxLean.Rules.Territorial (1.5s)
+✔ [17/172] Built TaxLean.Pension:c.o (743ms)
+✔ [18/172] Built TaxLean.Rules.Territorial:c.o (394ms)
+✔ [19/172] Built TaxLean.Params (2.1s)
+✔ [21/172] Built TaxLean.Pspa (1.4s)
+✔ [22/172] Built TaxLean.Editions.Jan2025.Amounts (994ms)
+✔ [23/172] Built TaxLean.Editions.Jan2024.Amounts (956ms)
+✔ [27/172] Built TaxLean.Params:c.o (1.3s)
+✔ [28/172] Built TaxLean.Editions.Jan2027.Amounts (1.7s)
+✔ [29/172] Built TaxLean.Pspa:c.o (355ms)
+✔ [30/172] Built TaxLean.Editions.Jan2026.Amounts (1.7s)
+✔ [33/172] Built TaxLean.Editions.Jul2025.Amounts (1.9s)
+✔ [35/172] Built TaxLean.Editions.Jul2026.Amounts (904ms)
+✔ [37/172] Built TaxLean.Rules.WorkersComp (2.5s)
+✔ [39/172] Built TaxLean.Editions.Jul2025.Amounts:c.o (937ms)
+✔ [40/172] Built TaxLean.Editions.Jan2024.Amounts:c.o (1.5s)
+✔ [41/172] Built TaxLean.Editions.Jan2026.Amounts:c.o (1.6s)
+✔ [42/172] Built TaxLean.Editions (970ms)
+✔ [44/172] Built TaxLean.Editions.Jul2026.Amounts:c.o (1.6s)
+✔ [45/172] Built TaxLean.Rules.Brackets (2.0s)
+✔ [47/172] Built TaxLean.Editions.Jan2025.Amounts:c.o (2.6s)
+✔ [48/172] Built TaxLean.Editions:c.o (558ms)
+✔ [49/172] Built TaxLean.Editions.Jan2027.Amounts:c.o (2.8s)
+✔ [50/172] Built TaxLean.Rules.Federal (460ms)
+✔ [52/172] Built TaxLean.Rules.Brackets:c.o (574ms)
+✔ [53/172] Built TaxLean.Rules.WorkersComp:c.o (1.7s)
+✔ [54/172] Built TaxLean.Rules.Federal:c.o (216ms)
+✔ [55/172] Built TaxLean.Rules.Provinces (3.3s)
+✔ [57/172] Built TaxLean.PayrollTax (7.9s)
+✔ [59/172] Built TaxLean.Rules.Provinces:c.o (334ms)
+✔ [60/172] Built TaxLean.Rules.Extras (424ms)
+✔ [62/172] Built TaxLean.Rules.Extras:c.o (290ms)
+✔ [63/172] Built TaxLean.PayrollTax:c.o (1.5s)
+✔ [64/172] Built TaxLean.Rules.Deduction (2.2s)
+✔ [66/172] Built TaxLean.Rules.Annual (371ms)
+✔ [68/172] Built TaxLean.Rules.Annual:c.o (287ms)
+✔ [69/172] Built TaxLean.Rules.Commission (696ms)
+✔ [71/172] Built TaxLean.Rules.Claims (418ms)
+✔ [73/172] Built TaxLean.Rules.Deduction:c.o (1.5s)
+✔ [74/172] Built TaxLean.Rules.Commission:c.o (510ms)
+✔ [75/172] Built TaxLean.Rules.Bonus (1.3s)
+✔ [77/172] Built TaxLean.Rules.Claims:c.o (285ms)
+✔ [78/172] Built TaxLean.Rules.Quebec (868ms)
+✔ [80/172] Built TaxLean.Rules.Bonus:c.o (1.2s)
+✔ [81/172] Built TaxLean.Verified (1.6s)
+✔ [83/172] Built TaxLean.Rules.Cumulative (856ms)
+✔ [84/172] Built TaxLean.Editions.Jul2026.Findings (844ms)
+✔ [85/172] Built TaxLean.Rules.Retro (1.8s)
+✔ [86/172] Built TaxLean.Rules.Quebec:c.o (2.5s)
+✔ [87/172] Built TaxLean.Editions.Quebec (2.8s)
+✔ [88/172] Built TaxLean.Rules.QuebecTax (3.8s)
+✔ [89/172] Built TaxLean.Editions.Jan2026.Findings (3.7s)
+✔ [90/172] Built TaxLean.Editions.Jan2027.Findings (9.9s)
+✔ [91/172] Built TaxLean.Pier (15s)
+⚠ [100/172] Built TaxLean.Editions.Jan2026.Slow (66s)
+warning: TaxLean/Editions/Jan2026/Slow.lean:41:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [102/172] Built TaxLean.Rules.Cumulative:c.o (1.8s)
+✔ [103/172] Built TaxLean.Rules.Retro:c.o (2.5s)
+✔ [104/172] Built TaxLean.Rules.QuebecTax:c.o (10s)
+✔ [105/172] Built TaxLean.Pier:c.o (1.7s)
+✔ [106/172] Built TaxLean.Rules.Transfer (2.8s)
+✔ [107/172] Built TaxLean.Rules.Employer (3.4s)
+✔ [110/172] Built TaxLean.Editions.Jan2026.Verified (110s)
+✔ [112/172] Built TaxLean.Rules.Transfer:c.o (215ms)
+✔ [113/172] Built TaxLean.Rules.Employer:c.o (1.6s)
+✔ [114/172] Built TaxLean.Editions.Transfer (941ms)
+✔ [115/172] Built TaxLean.Editions.QuebecTax (28s)
+✔ [117/172] Built TaxLean.Rules.Exempt (1.8s)
+✔ [120/172] Built TaxLean.Rules.Exempt:c.o (662ms)
+✔ [121/172] Built TaxLean.Editions.Jan2025.Verified (109s)
+✔ [122/172] Built TaxLean.Editions.Jul2026.Verified (118s)
+✔ [123/172] Built TaxLean.Editions.Jan2027.Verified (118s)
+✔ [124/172] Built TaxLean.Editions.Jul2025.Verified (119s)
+✔ [125/172] Built TaxLean.Editions.Jan2024.Verified (109s)
+✔ [126/172] Built TaxLean.Editions.Employer (8.9s)
+✔ [127/172] Built TaxLean.Payroll (9.3s)
+✔ [128/172] Built TaxLean.Editions.QuebecWebras (15s)
+✔ [137/172] Built TaxLean.Editions.Jul2026.Pdoc (32s)
+✔ [139/172] Built TaxLean.Payroll:c.o (4.9s)
+✔ [140/172] Built TaxLean.T4 (4.8s)
+✔ [142/172] Built TaxLean.T4:c.o (2.3s)
+✔ [143/172] Built TaxLean.RL1 (4.5s)
+✔ [145/172] Built TaxLean.RL1:c.o (2.4s)
+✔ [146/172] Built Oracle (7.2s)
+✔ [148/172] Built TaxLean.Editions.Jan2025.Pdoc (47s)
+✔ [150/172] Built TaxLean.Editions.Jul2025.Pdoc (52s)
+✔ [152/172] Built Oracle:c.o (8.0s)
+✔ [153/172] Built oracle:exe (1.0s)
+✔ [154/172] Built TaxLean.Editions.Jan2024.Pdoc (64s)
+⚠ [156/172] Built TaxLean.Editions.Jan2027.Slow (183s)
+warning: TaxLean/Editions/Jan2027/Slow.lean:41:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:244:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:346:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:445:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:544:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:643:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:742:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:841:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:940:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:1039:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TaxLean/Editions/Jan2027/Slow.lean:1138:41: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [158/172] Built TaxLean.Editions.Jan2026.Pdoc (63s)
+✔ [160/172] Built TaxLean.Editions.Jan2027.SlowWeekly (147s)
+✔ [162/172] Built TaxLean.Editions.Jan2027.SlowSemiMonthly (148s)
+✔ [164/172] Built TaxLean.Editions.Jan2027.SlowMonthly (149s)
+✔ [166/172] Built TaxLean.Claims (685ms)
+✔ [168/172] Built TaxLean.Editions.Jan2027.Pdoc (227s)
+✔ [170/172] Built TaxLean (219ms)
+Build completed successfully (172 jobs).

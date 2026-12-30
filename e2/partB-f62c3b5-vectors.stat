@@ -1,0 +1,11 @@
+ vectors/amounts.json         | 199 ++++++++++++++++++++++++++++++++++++++++++-
+ vectors/disagreements.json   |   2 +-
+ vectors/editions.json        |   6 +-
+ vectors/employer.jsonl       | 110 ++++++++++++++++++++++++
+ vectors/formula-claims.jsonl |  74 ++++++++++++++++
+ vectors/lump-alone.jsonl     |  52 +++++++++++
+ vectors/quebec-rules.jsonl   | 168 ++++++++++++++++++++++++++++++++++++
+ vectors/quebec-webras.jsonl  |   8 +-
+ vectors/summary.json         |  12 +--
+ vectors/t4127-only.jsonl     |  92 ++++++++++++++++++++
+ 10 files changed, 708 insertions(+), 15 deletions(-)

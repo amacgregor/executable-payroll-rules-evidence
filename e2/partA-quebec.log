@@ -1,0 +1,41 @@
+E2 part A, Quebec amounts, 2026-12-29T21:41:42Z, clone of lean-payroll-ca@9b64a2f
+Document: the author's download 'TP-1015.F(2027-01).pdf', sha256 c9d1e786ee6d4d00c82cabbea79e2c0efb294d52886fe1029a4c10324a2ad3f7, 55 pages.
+It is the French guide (TP-1015.F). docs/sources.md records the English one (TP-1015.F-V), sha256 8f60a023...85a1f.
+parse_sources.py on it: first 'not the checksum in docs/sources.md'; with the checksum replaced, it stops in brackets() with 'ValueError: max() iterable argument is empty' (it looks for the English wording).
+So step 1 is not replayed for Quebec. Step 2 is: the operator typed the amounts from the French text.
+
+## check_amounts.py (against the repository's printed/, which came from the English guide)
+Traceback (most recent call last):
+  File "<work>/replay-qc/scripts/check_amounts.py", line 107, in <module>
+    main()
+  File "<work>/replay-qc/scripts/check_amounts.py", line 96, in main
+    problems, amounts, places = check(path.stem, json.loads(path.read_text()), printed)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/replay-qc/scripts/check_amounts.py", line 60, in check
+    quebec = re.search(r"TP-1015\.F-V \((.+)\)", amounts["quebec"]["tax"]["source"])[1]
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+2026-07.json: 117 amounts match the documents, in 147 places
+exit 1
+
+33 quebec values entered; 301 values in all; 0 differ from the repository file
+
+## Natural error 1 (the operator's): quebec.tax.source written as 'Revenu Québec TP-1015.F (2027-01), replayed entry'
+check_amounts.py reads that note to choose the document, and expects 'TP-1015.F-V (<edition>)'. Result:
+TypeError: 'NoneType' object is not subscriptable
+exit 1: rejected, by a crash and not by a message that names the cause.
+
+## With the note corrected to 'Revenu Québec TP-1015.F-V (2027-01)'
+2027-01.json: 117 amounts match the documents, in 160 places
+exit 0
+
+## Found during the replay, not in the frozen E4 plan: the Quebec tax block left as it was in 2026, with its source note
+A plausible year-end error: T4127 is entered, TP-1015.F is not. quebec.tax (A, T, K, basic, workersMax, source) is put back to the values of amounts/2026-07.json. Everything else is the correct 2027-01 file.
+quebec.tax was {"source": "Revenu Québec TP-1015.F-V (2027-01)", "A": [0, 56055, 112105, 136410], "T": ["0.14", "0.19", "0.24", "0.2575"], "K": [0, 2802, 8408, 10795], "basic": "19549", "workersMax": "1495", "workersByPeriod": true}
+quebec.tax now {"source": "Revenu Québec TP-1015.F-V (2026-01)", "A": [0, 54345, 108680, 132245], "T": ["0.14", "0.19", "0.24", "0.2575"], "K": [0, 2717, 8151, 10465], "basic": "18952", "workersMax": "1450", "workersByPeriod": true}
+exit 1  python3 scripts/check_amounts.py  | 2026-01.json: 117 amounts match the documents, in 160 places 2026-07.json: 117 amounts match the documents, in 147 places 
+exit 0  python3 scripts/gen_amounts.py  | 
+exit 0  lake build TaxLean.Editions.Jan2027.Verified  | Build completed successfully (28 jobs). 
+exit 0  lake build TaxLean.Editions.Jan2027.Pdoc  | Build completed successfully (34 jobs). 
+exit 1  lake build TaxLean.Editions.QuebecWebras  | error: TaxLean/Editions/QuebecWebras.lean:590:371: Tactic `decide` proved that the proposition error: build failed 
+exit 1  lake build TaxLean  | error: TaxLean/Editions/QuebecWebras.lean:590:371: Tactic `decide` proved that the proposition error: build failed 

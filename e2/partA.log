@@ -1,0 +1,37 @@
+## check_amounts.py on the operator's file
+2024-01.json: 115 amounts match the documents, in 158 places
+2025-01.json: 118 amounts match the documents, in 161 places
+2025-07.json: 117 amounts match the documents, in 148 places
+2026-01.json: 117 amounts match the documents, in 160 places
+2026-07.json: 117 amounts match the documents, in 147 places
+2027-01.json: 117 amounts match the documents, in 160 places
+exit 0
+
+## differences from the repository's amounts/2027-01.json (name, effective and source left out)
+302 values entered or kept; 0 differ
+
+## gen_amounts.py (step 3)
+2024-01.json -> Jan2024
+2025-01.json -> Jan2025
+2025-07.json -> Jul2025
+2026-01.json -> Jan2026
+2026-07.json -> Jul2026
+2027-01.json -> Jan2027
+exit 0
+git status:
+ M TaxLean/Editions/Jan2027/Amounts.lean
+ M amounts/2027-01.json
+ M docs/sources.md
+ M printed/t4127-2027-01.json
+git diff --stat -- TaxLean amounts:
+ TaxLean/Editions/Jan2027/Amounts.lean |   6 +-
+ amounts/2027-01.json                  | 961 +++++++++++++++++-----------------
+ 2 files changed, 485 insertions(+), 482 deletions(-)
+--- a/TaxLean/Editions/Jan2027/Amounts.lean
++++ b/TaxLean/Editions/Jan2027/Amounts.lean
+-Source: CRA T4127, 124th edition, effective January 1, 2027, Chapter 8
+-(`docs/sources.md`). `BPAF` amounts are from the formula in Chapter 2.
+-The provincial rule amounts are from Chapter 4.
+-
+-Manitoba's and Yukon's basic amounts are the full `BPAMB` and `BPAYT`.
++Source: CRA T4127, 124th edition, effective January 1, 2027 (replayed entry)

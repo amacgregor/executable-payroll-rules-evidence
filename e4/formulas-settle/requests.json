@@ -1,0 +1,127 @@
+{
+ "made": 3590,
+ "accepted_by_unchanged_oracle": 3582,
+ "basic_amount_cents": 1954900,
+ "by_aim": {
+  "FM09": 3432,
+  "HM13 HM14": 84,
+  "HM17": 42,
+  "HM27": 16,
+  "HM48": 4,
+  "HM51": 4
+ },
+ "refused": [
+  {
+   "aimed_at": "HM27",
+   "note": "2026-01 ON, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2026-01",
+    "province": "ON",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2026-01 QC, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2026-01",
+    "province": "QC",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2026-07 ON, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2026-07",
+    "province": "ON",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2026-07 QC, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2026-07",
+    "province": "QC",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2027-01 ON, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2027-01",
+    "province": "ON",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2027-01 QC, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2027-01",
+    "province": "QC",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2025-07 ON, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2025-07",
+    "province": "ON",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  },
+  {
+   "aimed_at": "HM27",
+   "note": "2025-07 QC, bonus with LASTI and no pay; rules: pdoc",
+   "request": {
+    "edition": "2025-07",
+    "province": "QC",
+    "P": 26,
+    "I": 0,
+    "LASTI": 200000,
+    "B": 500000,
+    "rules": "pdoc"
+   },
+   "error": "LASTI is not in either calculator"
+  }
+ ]
+}

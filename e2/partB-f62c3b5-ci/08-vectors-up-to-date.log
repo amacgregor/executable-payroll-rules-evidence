@@ -1,0 +1,22 @@
+2024-01 589 vectors
+2025-01 359 vectors
+2025-07 360 vectors
+2026-01 551 vectors
+2026-07 247 vectors
+2027-01 1762 vectors
+formula-claims 540 vectors
+t4127-only 644 vectors
+quebec-webras 93 vectors
+quebec-rules 1176 vectors
+lump-alone 364 vectors
+employer 752 vectors
+payroll-tax 1023 vectors
+pier 546 vectors
+t4 511 vectors
+t4-summary 45 vectors
+rl1-summary 248 vectors
+clergy 63 vectors
+territorial 70 vectors
+pspa 172 vectors
+ TaxLean/Editions/QuebecWebras.lean | 36 ++++++++++++++++++------------------
+ 1 file changed, 18 insertions(+), 18 deletions(-)

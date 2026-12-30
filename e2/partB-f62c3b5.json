@@ -1,0 +1,39 @@
+{
+ "step 3: check_amounts.py rejects an edition with no document": true,
+ "after step 3: check_pdoc.py rejects the edition": true,
+ "step 5: the build passes after step 4 as written": true,
+ "step 6: check_pdoc.py rejects an edition with no calculator results": true,
+ "step 6: its message names the edition": true,
+ "step 7: readiness.py --check fails until the counts follow": true,
+ "step 7: readiness.py --check passes once the listed counts are edited": true,
+ "CI steps that reject the edition": [
+  "03-generated-up-to-date",
+  "04-amounts-match-documents",
+  "05-every-edition-has-pdoc-results",
+  "08-vectors-up-to-date"
+ ],
+ "CI steps that pass": [
+  "01-no-unfinished-ci",
+  "01b-no-unfinished-strict",
+  "02-proofs-use-the-list-of-editions",
+  "06-lake-build",
+  "07-lint-defaults",
+  "09-test-oracle",
+  "10-check-schemas",
+  "11-readiness"
+ ],
+ "the oracle answers requests for 2027-07": true,
+ "stand-in with no amounts and no checksum in docs/sources.md: check_amounts.py rejects it": true,
+ "forged printed file with a matching line in docs/sources.md: check_amounts.py rejects it": false,
+ "with the forged document: check_pdoc.py still rejects the edition": true,
+ "step 4 edits whose absence fails the build": {
+  "copy Verified.lean and change the names": true,
+  "TaxLean.lean: import its Verified": false,
+  "TaxLean/Editions/QuebecTax.lean: add table_<name>": true,
+  "TaxLean/Editions/Quebec.lean: add verified_<name>": true,
+  "TaxLean/Editions/Employer.lean: add verified_<name>": true,
+  "TaxLean/Claims.lean: import its Verified, and add a case to editions_verified": true,
+  "TaxLean/Editions.lean: import its Amounts": true,
+  "TaxLean/Editions.lean: add it to `editions`": true
+ }
+}

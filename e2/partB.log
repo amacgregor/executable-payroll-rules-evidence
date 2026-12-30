@@ -1,0 +1,207 @@
+E2 part B: add an edition 2027-07 by steps 2 to 7 of docs/maintaining.md, in a clone of lean-payroll-ca@9b64a2f. Started 2026-12-29T21:18:37Z.
+No July 2027 document exists, so step 1 has no input.
+
+### Step 2: copy the newest edition, set name and effective
+$ cp amounts/2027-01.json amounts/2027-07.json; set name=jul2027, effective=2027-07-01
+name was jan2027 effective was 2027-01-01
+now jul2027 2027-07-01
+
+### Step 3a: the amounts check, with no document for the new edition
+$ python3 scripts/check_amounts.py
+2024-01.json: 115 amounts match the documents, in 158 places
+2025-01.json: 118 amounts match the documents, in 161 places
+2025-07.json: 117 amounts match the documents, in 148 places
+2026-01.json: 117 amounts match the documents, in 160 places
+2026-07.json: 117 amounts match the documents, in 147 places
+2027-01.json: 117 amounts match the documents, in 160 places
+2027-07.json:
+  't4127-2027-07' isn't in printed/. Save the document and run scripts/parse_sources.py
+exit 1
+
+### Step 3b: generate the Lean amounts
+$ python3 scripts/gen_amounts.py
+2024-01.json -> Jan2024
+2025-01.json -> Jan2025
+2025-07.json -> Jul2025
+2026-01.json -> Jan2026
+2026-07.json -> Jul2026
+2027-01.json -> Jan2027
+2027-07.json -> Jul2027
+exit 0
+git status:
+?? TaxLean/Editions/Jul2027/
+?? amounts/2027-07.json
+
+### Step 4: copy Verified.lean, add the edition to `editions`, add its files to TaxLean.lean
+(only what the step says: no other file is touched)
+ M TaxLean.lean
+ M TaxLean/Editions.lean
+?? TaxLean/Editions/Jul2027/
+?? amounts/2027-07.json
++import TaxLean.Editions.Jul2027.Verified
+-def editions : List Edition := [jan2024, jan2025, jul2025, jan2026, jul2026, jan2027]
++def editions : List Edition := [jan2024, jan2025, jul2025, jan2026, jul2026, jan2027, jul2027]
+
+### Step 5: lake build
+$ lake build   (started 21:18:56)
+⚠ [97/133] Replayed TaxLean.Editions.Jan2026.Slow
+⚠ [99/133] Replayed TaxLean.Editions.Jan2027.Slow
+✖ [109/133] Building TaxLean.Editions (965ms)
+error: TaxLean/Editions.lean:20:86: Unknown identifier `jul2027`
+error: TaxLean/Editions.lean:28:81: Tactic `decide` failed to reduce
+error: TaxLean/Editions.lean:29:81: Tactic `decide` failed to reduce
+error: TaxLean/Editions.lean:30:82: Tactic `decide` failed to reduce
+error: TaxLean/Editions.lean:31:81: Tactic `decide` failed to reduce
+error: TaxLean/Editions.lean:32:80: Tactic `decide` failed to reduce
+error: TaxLean/Editions.lean:33:67: Tactic `decide` failed to reduce
+error: build failed
+
+real	1m18.073s
+user	0m49.344s
+sys	0m2.435s
+
+### Unlisted edit 1: import the new Amounts file in TaxLean/Editions.lean (flagged by the build: Unknown identifier jul2027)
+$ lake build   (started 21:20:20)
+Build completed successfully (133 jobs).
+
+real	0m27.938s
+user	0m30.633s
+sys	0m1.904s
+
+### Step 6: no PDOC results exist for 2027-07. Generate the PDOC tests anyway
+$ python3 scripts/gen_pdoc_tests.py   (started 21:21:00)
+2024-01 589 cases, 24 skipped
+2025-01 359 cases, 10 skipped
+2025-07 360 cases, 14 skipped
+2026-01 551 cases, 11 skipped
+2026-07 247 cases, 6 skipped
+2027-01 1762 cases, 119 skipped
+exit 0
+git status after step 6:
+ M TaxLean.lean
+ M TaxLean/Editions.lean
+?? TaxLean/Editions/Jul2027/
+?? amounts/2027-07.json
+
+### Step 7a: raise the second number of specVersion in Oracle.lean (5.1.2 -> 5.2.0)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+### Step 7b: build the oracle
+$ lake build oracle   (started 21:21:01)
+✔ [113/118] Built TaxLean.Editions:c.o (978ms)
+✔ [114/118] Built TaxLean.Editions.Jul2027.Amounts:c.o (2.0s)
+✔ [115/118] Built Oracle (6.8s)
+✔ [117/118] Built Oracle:c.o (11s)
+✔ [118/118] Built oracle:exe (4.9s)
+Build completed successfully (118 jobs).
+exit 0
+
+### Step 7c: export the vectors
+$ python3 scripts/export_vectors.py   (started 21:21:25)
+quebec-webras 93 vectors
+quebec-rules 1176 vectors
+lump-alone 364 vectors
+employer 752 vectors
+payroll-tax 1023 vectors
+pier 546 vectors
+t4 511 vectors
+t4-summary 45 vectors
+rl1-summary 248 vectors
+clergy 63 vectors
+territorial 70 vectors
+pspa 172 vectors
+exit 0
+git status after step 7:
+ M Oracle.lean
+ M TaxLean.lean
+ M TaxLean/Editions.lean
+ M vectors/amounts.json
+ M vectors/disagreements.json
+ M vectors/editions.json
+ M vectors/employer.jsonl
+ M vectors/formula-claims.jsonl
+ M vectors/lump-alone.jsonl
+ M vectors/quebec-rules.jsonl
+ M vectors/quebec-webras.jsonl
+ M vectors/summary.json
+ M vectors/t4127-only.jsonl
+?? TaxLean/Editions/Jul2027/
+?? amounts/2027-07.json
+
+## After step 7: the repository's CI checks, on the clone with the edition 2027-07 (no document, no calculator results)
+
+### CI: amounts match the documents
+$ python3 scripts/check_amounts.py   (started 21:36:49)
+2024-01.json: 115 amounts match the documents, in 158 places
+2025-01.json: 118 amounts match the documents, in 161 places
+2025-07.json: 117 amounts match the documents, in 148 places
+2026-01.json: 117 amounts match the documents, in 160 places
+2026-07.json: 117 amounts match the documents, in 147 places
+2027-01.json: 117 amounts match the documents, in 160 places
+2027-07.json:
+  't4127-2027-07' isn't in printed/. Save the document and run scripts/parse_sources.py
+exit 1
+
+### CI: test the oracle
+$ python3 scripts/test_oracle.py   (started 21:36:49)
+289 refused, 23 accepted, and the known results: all as expected
+exit 0
+
+### CI: check the schemas
+$ <work>/venv/bin/python scripts/check_schemas.py   (started 21:37:09)
+10404 lines and the amounts match the schemas, version 5.2.0
+exit 0
+
+### CI: readiness scorecard
+$ python3 scripts/readiness.py --check   (started 21:37:20)
+validation error: domains[0].items[17].counts[0] mismatch in vectors/summary.json: expected 552, got 644
+validation error: domains[0].items[18].counts[0] mismatch in vectors/summary.json: expected 1008, got 1176
+exit 1
+
+### Is the new edition served, and does anything record that it has no calculator results?
+{"A":7725510,"C":16476,"C2":0,"EI":4920,"F5":2865,"K1":236306,"K1P":66968,"K2":64934,"K2P":23423,"K4":21560,"K4P":0,"K5P":0,"S":0,"T1":870630,"T2":465893,"T3":870630,"T4":390893,"TC":1687900,"TCP":1326100,"V1":0,"V2":75000,"employerC":16476,"employerC2":0,"employerEI":6888,"fedTax":33486,"netPay":22
+summary.json files: ['2024-01.jsonl', '2025-01.jsonl', '2025-07.jsonl', '2026-01.jsonl', '2026-07.jsonl', '2027-01.jsonl']
+editions.json: {"specVersion": "5.2.0", "dates": [{"edition": null, "date": [2023, 12, 31]}, {"edition": "2024-01", "date": [2024, 1, 1]}, {"edition": "2024-01", "date": [2024, 6, 30]}, {"edition": "2024-01", "date": [2024, 7, 1]}, {"edition": "2024-01", "date": [2024, 12, 31]}, {"edition": "2025-01", "date": [2025, 1, 1]}, {"edition": "2025-01", "date": [2025, 6, 30]}, {"edition": "2025-07", "date": [2025, 7, 1
+readiness.json mentions of 2027-07: 0
+
+Finished 2026-12-29T21:37:23Z.
+
+## Unlisted edit 2: the counts in docs/readiness.json (flagged by readiness.py --check)
+ item 17 ded-diff-fund-rounding counts {'file': 'vectors/summary.json', 'path': ['files', 't4127-only.jsonl', 'cases'], 'equals': 552}
+ item 18 ded-diff-qc-flat-lump-rounding counts {'file': 'vectors/summary.json', 'path': ['files', 'quebec-rules.jsonl', 'cases'], 'equals': 1008}
+361:              "equals": 552
+385:              "equals": 1008
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+$ python3 scripts/readiness.py --check
+readiness.json OK: lean-payroll-ca — 97.8% (48/52 items, 0 open)
+exit 0
+
+## Every check again, with both unlisted edits made. The edition 2027-07 still has no document and no calculator results.
+exit 1  python3 scripts/check_amounts.py  |   't4127-2027-07' isn't in printed/. Save the document and run scripts/parse_sources.py
+exit 0  lake build  | Build completed successfully (133 jobs).
+exit 0  python3 scripts/test_oracle.py  | 289 refused, 23 accepted, and the known results: all as expected
+exit 0  <work>/venv/bin/python scripts/check_schemas.py  | 10404 lines and the amounts match the schemas, version 5.2.0
+exit 0  python3 scripts/readiness.py --check  | readiness.json OK: lean-payroll-ca — 97.8% (48/52 items, 0 open)
+
+Files changed in the clone:
+ M Oracle.lean
+ M TaxLean.lean
+ M TaxLean/Editions.lean
+ M docs/readiness.json
+ M vectors/amounts.json
+ M vectors/disagreements.json
+ M vectors/editions.json
+ M vectors/employer.jsonl
+ M vectors/formula-claims.jsonl
+ M vectors/lump-alone.jsonl
+ M vectors/quebec-rules.jsonl
+ M vectors/quebec-webras.jsonl
+ M vectors/summary.json
+ M vectors/t4127-only.jsonl
+?? TaxLean/Editions/Jul2027/
+?? amounts/2027-07.json
+
+## Synthetic: the same edition with a document that prints no changed amount, and still no calculator results
+(printed/t4127-2027-07.json written by hand with an empty list of amounts: a July edition prints only what changed. This is not a real document.)
+exit 0  python3 scripts/check_amounts.py  | 2027-01.json: 117 amounts match the documents, in 160 places 2027-07.json: 117 amounts match the documents, in 160 places 
+exit 0  python3 scripts/readiness.py --check  | readiness.json OK: lean-payroll-ca — 97.8% (48/52 items, 0 open) 

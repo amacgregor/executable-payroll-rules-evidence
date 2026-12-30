@@ -1,0 +1,14 @@
+base commit 9b64a2f3678eefe2f8d6ace69ec4a746c06042cd
+plan sha256 b0fbab1d062eae9a4d58fc7b9a25b8aa94fad1ddf2850da4cb94fe79ab530cb3
+started 2026-12-29T19:11:54Z
+plan-rules sha256 a23c4eb06516daf23583c7a3961371522742af5b20cc2398a733dcb372308df4 frozen 2026-12-29T20:00:05Z
+plan-formulas sha256 f8395d0ceb5698ff95350102a7f389d21072f3e71be56ea7f23c129e032ba2f7 frozen 2026-12-29T20:00:05Z
+amounts plan finished 2026-12-29T22:15:41Z: 239 results
+rules plan finished 2026-12-29T22:54:10Z: 26 results
+formulas plan finished 2026-12-30T01:45:10Z: 60 results
+follow-up restarted one build at a time 2026-12-30T02:32:55Z; the three-worker start (9 rows, 6 of them killed builds) was stopped
+formulas follow-up finished 2026-12-30T04:10:14Z: 34 rows
+rules rerun (GR11) finished 2026-12-30T04:14:55Z
+formula differential finished 2026-12-30T04:24:25Z: 19 rows
+formula differential, targeted set, finished 2026-12-30T04:29:10Z
+formula differential, modes set, finished 2026-12-30T04:34:16Z

@@ -1,0 +1,3538 @@
+{
+ "formula_sites": {
+  "F rounding": 109,
+  "H boundary": 63,
+  "H dropped": 220,
+  "H lesser": 162,
+  "H operator": 389,
+  "H variable": 722
+ },
+ "seeds": [
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 49979,
+     "line": 1088,
+     "old": "6_004_400",
+     "new": "5_852_300"
+    }
+   ],
+   "id": "RA000"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50006,
+     "line": 1088,
+     "old": "390_300",
+     "new": "380_400"
+    }
+   ],
+   "id": "RA001"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50054,
+     "line": 1089,
+     "old": "12_008_800",
+     "new": "11_704_500"
+    }
+   ],
+   "id": "RA002"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50082,
+     "line": 1089,
+     "old": "1_050_800",
+     "new": "1_024_100"
+    }
+   ],
+   "id": "RA003"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50132,
+     "line": 1090,
+     "old": "18_615_700",
+     "new": "18_144_000"
+    }
+   ],
+   "id": "RA004"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50160,
+     "line": 1090,
+     "old": "1_609_200",
+     "new": "1_568_500"
+    }
+   ],
+   "id": "RA005"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50210,
+     "line": 1091,
+     "old": "26_520_300",
+     "new": "25_848_200"
+    }
+   ],
+   "id": "RA006"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50238,
+     "line": 1091,
+     "old": "2_670_100",
+     "new": "2_602_400"
+    }
+   ],
+   "id": "RA007"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50288,
+     "line": 1093,
+     "old": "1_687_900",
+     "new": "1_645_200"
+    }
+   ],
+   "id": "RA008"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50320,
+     "line": 1094,
+     "old": "1_521_400",
+     "new": "1_482_900"
+    }
+   ],
+   "id": "RA009"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50354,
+     "line": 1095,
+     "old": "18_615_700",
+     "new": "18_144_000"
+    }
+   ],
+   "id": "RA010"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50387,
+     "line": 1096,
+     "old": "26_520_300",
+     "new": "25_848_200"
+    }
+   ],
+   "id": "RA011"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50416,
+     "line": 1097,
+     "old": "154_000",
+     "new": "150_100"
+    }
+   ],
+   "id": "RA012"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50479,
+     "line": 1100,
+     "old": "7_670_000",
+     "new": "7_460_000"
+    }
+   ],
+   "id": "RA013"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50540,
+     "line": 1102,
+     "old": "575",
+     "new": "595"
+    }
+   ],
+   "id": "RA014"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50568,
+     "line": 1103,
+     "old": "475",
+     "new": "495"
+    }
+   ],
+   "id": "RA015"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50596,
+     "line": 1104,
+     "old": "420_900",
+     "new": "423_045"
+    }
+   ],
+   "id": "RA016"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50627,
+     "line": 1105,
+     "old": "347_700",
+     "new": "351_945"
+    }
+   ],
+   "id": "RA017"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50655,
+     "line": 1106,
+     "old": "8_740_000",
+     "new": "8_500_000"
+    }
+   ],
+   "id": "RA018"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50708,
+     "line": 1108,
+     "old": "42_800",
+     "new": "41_600"
+    }
+   ],
+   "id": "RA019"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50794,
+     "line": 1111,
+     "old": "7_080_000",
+     "new": "6_890_000"
+    }
+   ],
+   "id": "RA020"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50811,
+     "line": 1111,
+     "old": "164",
+     "new": "163"
+    }
+   ],
+   "id": "RA021"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50829,
+     "line": 1111,
+     "old": "116_112",
+     "new": "112_307"
+    }
+   ],
+   "id": "RA022"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50974,
+     "line": 1115,
+     "old": "461_160",
+     "new": "447_930"
+    }
+   ],
+   "id": "RA023"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51009,
+     "line": 1116,
+     "old": "387_960",
+     "new": "376_830"
+    }
+   ],
+   "id": "RA024"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51039,
+     "line": 1117,
+     "old": "129",
+     "new": "130"
+    }
+   ],
+   "id": "RA025"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51072,
+     "line": 1118,
+     "old": "91_332",
+     "new": "89_570"
+    }
+   ],
+   "id": "RA026"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51112,
+     "line": 1119,
+     "old": "10_600_000",
+     "new": "10_300_000"
+    }
+   ],
+   "id": "RA027"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51182,
+     "line": 1121,
+     "old": "45_580",
+     "new": "44_290"
+    }
+   ],
+   "id": "RA028"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51258,
+     "line": 1123,
+     "old": "63_812",
+     "new": "62_006"
+    }
+   ],
+   "id": "RA029"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51563,
+     "line": 1128,
+     "old": "5_605_500",
+     "new": "5_434_500"
+    }
+   ],
+   "id": "RA030"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51590,
+     "line": 1128,
+     "old": "280_200",
+     "new": "271_700"
+    }
+   ],
+   "id": "RA031"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51638,
+     "line": 1129,
+     "old": "11_210_500",
+     "new": "10_868_000"
+    }
+   ],
+   "id": "RA032"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51666,
+     "line": 1129,
+     "old": "840_800",
+     "new": "815_100"
+    }
+   ],
+   "id": "RA033"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51714,
+     "line": 1130,
+     "old": "13_641_000",
+     "new": "13_224_500"
+    }
+   ],
+   "id": "RA034"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51742,
+     "line": 1130,
+     "old": "1_079_500",
+     "new": "1_046_500"
+    }
+   ],
+   "id": "RA035"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51797,
+     "line": 1132,
+     "old": "1_954_900",
+     "new": "1_895_200"
+    }
+   ],
+   "id": "RA036"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51833,
+     "line": 1133,
+     "old": "149_500",
+     "new": "145_000"
+    }
+   ],
+   "id": "RA037"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52097,
+     "line": 1141,
+     "old": "6_242_400",
+     "new": "6_120_000"
+    }
+   ],
+   "id": "RA038"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52124,
+     "line": 1141,
+     "old": "124_800",
+     "new": "122_400"
+    }
+   ],
+   "id": "RA039"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52176,
+     "line": 1142,
+     "old": "15_734_400",
+     "new": "15_425_900"
+    }
+   ],
+   "id": "RA040"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52204,
+     "line": 1142,
+     "old": "439_500",
+     "new": "430_900"
+    }
+   ],
+   "id": "RA041"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52256,
+     "line": 1143,
+     "old": "18_881_300",
+     "new": "18_511_100"
+    }
+   ],
+   "id": "RA042"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52284,
+     "line": 1143,
+     "old": "628_300",
+     "new": "616_000"
+    }
+   ],
+   "id": "RA043"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52336,
+     "line": 1144,
+     "old": "25_175_000",
+     "new": "24_681_300"
+    }
+   ],
+   "id": "RA044"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52364,
+     "line": 1144,
+     "old": "880_100",
+     "new": "862_800"
+    }
+   ],
+   "id": "RA045"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52416,
+     "line": 1145,
+     "old": "37_762_500",
+     "new": "37_022_000"
+    }
+   ],
+   "id": "RA046"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52444,
+     "line": 1145,
+     "old": "1_257_700",
+     "new": "1_233_100"
+    }
+   ],
+   "id": "RA047"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52507,
+     "line": 1147,
+     "old": "2_322_500",
+     "new": "2_276_900"
+    }
+   ],
+   "id": "RA048"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52574,
+     "line": 1148,
+     "old": "499_392",
+     "new": "489_600"
+    }
+   ],
+   "id": "RA049"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52799,
+     "line": 1154,
+     "old": "560",
+     "new": "614"
+    }
+   ],
+   "id": "RA050"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52878,
+     "line": 1155,
+     "old": "105_800",
+     "new": "78_600"
+    }
+   ],
+   "id": "RA051"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52958,
+     "line": 1156,
+     "old": "387_800",
+     "new": "360_600"
+    }
+   ],
+   "id": "RA052"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53038,
+     "line": 1157,
+     "old": "594_800",
+     "new": "567_600"
+    }
+   ],
+   "id": "RA053"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53118,
+     "line": 1158,
+     "old": "933_200",
+     "new": "906_100"
+    }
+   ],
+   "id": "RA054"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53198,
+     "line": 1159,
+     "old": "1_333_100",
+     "new": "1_305_900"
+    }
+   ],
+   "id": "RA055"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53280,
+     "line": 1160,
+     "old": "2_315_600",
+     "new": "2_288_400"
+    }
+   ],
+   "id": "RA056"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53407,
+     "line": 1163,
+     "old": "69_000",
+     "new": "80_500"
+    }
+   ],
+   "id": "RA057"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54245,
+     "line": 1181,
+     "old": "5_369_300",
+     "new": "5_233_300"
+    }
+   ],
+   "id": "RA058"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54272,
+     "line": 1181,
+     "old": "247_000",
+     "new": "240_700"
+    }
+   ],
+   "id": "RA059"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54324,
+     "line": 1182,
+     "old": "10_738_800",
+     "new": "10_466_600"
+    }
+   ],
+   "id": "RA060"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54352,
+     "line": 1182,
+     "old": "461_800",
+     "new": "450_100"
+    }
+   ],
+   "id": "RA061"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54404,
+     "line": 1183,
+     "old": "19_890_200",
+     "new": "19_386_100"
+    }
+   ],
+   "id": "RA062"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54432,
+     "line": 1183,
+     "old": "1_157_900",
+     "new": "1_128_600"
+    }
+   ],
+   "id": "RA063"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54495,
+     "line": 1185,
+     "old": "1_401_900",
+     "new": "1_366_400"
+    }
+   ],
+   "id": "RA064"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54787,
+     "line": 1193,
+     "old": "4_615_200",
+     "new": "4_467_800"
+    }
+   ],
+   "id": "RA065"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54814,
+     "line": 1193,
+     "old": "267_700",
+     "new": "259_100"
+    }
+   ],
+   "id": "RA066"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54866,
+     "line": 1194,
+     "old": "9_230_300",
+     "new": "8_935_400"
+    }
+   ],
+   "id": "RA067"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54893,
+     "line": 1194,
+     "old": "387_700",
+     "new": "375_300"
+    }
+   ],
+   "id": "RA068"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54945,
+     "line": 1195,
+     "old": "16_479_200",
+     "new": "15_952_800"
+    }
+   ],
+   "id": "RA069"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54973,
+     "line": 1195,
+     "old": "717_300",
+     "new": "694_300"
+    }
+   ],
+   "id": "RA070"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55025,
+     "line": 1196,
+     "old": "23_071_000",
+     "new": "22_334_000"
+    }
+   ],
+   "id": "RA071"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55053,
+     "line": 1196,
+     "old": "1_178_700",
+     "new": "1_141_000"
+    }
+   ],
+   "id": "RA072"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55107,
+     "line": 1197,
+     "old": "29_473_400",
+     "new": "28_531_900"
+    }
+   ],
+   "id": "RA073"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55135,
+     "line": 1197,
+     "old": "1_473_400",
+     "new": "1_426_300"
+    }
+   ],
+   "id": "RA074"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55189,
+     "line": 1198,
+     "old": "58_946_900",
+     "new": "57_063_800"
+    }
+   ],
+   "id": "RA075"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55217,
+     "line": 1198,
+     "old": "1_768_100",
+     "new": "1_711_700"
+    }
+   ],
+   "id": "RA076"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55271,
+     "line": 1199,
+     "old": "117_893_800",
+     "new": "114_127_500"
+    }
+   ],
+   "id": "RA077"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55300,
+     "line": 1199,
+     "old": "2_357_600",
+     "new": "2_282_300"
+    }
+   ],
+   "id": "RA078"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55363,
+     "line": 1201,
+     "old": "1_549_500",
+     "new": "1_500_000"
+    }
+   ],
+   "id": "RA079"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55655,
+     "line": 1209,
+     "old": "3_208_000",
+     "new": "3_099_500"
+    }
+   ],
+   "id": "RA080"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55682,
+     "line": 1209,
+     "old": "197_600",
+     "new": "190_900"
+    }
+   ],
+   "id": "RA081"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55734,
+     "line": 1210,
+     "old": "6_416_000",
+     "new": "6_199_100"
+    }
+   ],
+   "id": "RA082"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55761,
+     "line": 1210,
+     "old": "308_000",
+     "new": "297_600"
+    }
+   ],
+   "id": "RA083"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55813,
+     "line": 1211,
+     "old": "10_082_700",
+     "new": "9_741_700"
+    }
+   ],
+   "id": "RA084"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55841,
+     "line": 1211,
+     "old": "391_700",
+     "new": "378_400"
+    }
+   ],
+   "id": "RA085"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55893,
+     "line": 1212,
+     "old": "16_262_400",
+     "new": "15_712_400"
+    }
+   ],
+   "id": "RA086"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55921,
+     "line": 1212,
+     "old": "960_800",
+     "new": "928_300"
+    }
+   ],
+   "id": "RA087"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55982,
+     "line": 1214,
+     "old": "1_235_000",
+     "new": "1_193_200"
+    }
+   ],
+   "id": "RA088"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56274,
+     "line": 1222,
+     "old": "5_438_100",
+     "new": "5_300_300"
+    }
+   ],
+   "id": "RA089"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56299,
+     "line": 1222,
+     "old": "146_800",
+     "new": "143_100"
+    }
+   ],
+   "id": "RA090"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56351,
+     "line": 1223,
+     "old": "10_876_500",
+     "new": "10_600_900"
+    }
+   ],
+   "id": "RA091"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56379,
+     "line": 1223,
+     "old": "538_400",
+     "new": "524_700"
+    }
+   ],
+   "id": "RA092"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56431,
+     "line": 1224,
+     "old": "17_682_700",
+     "new": "17_234_600"
+    }
+   ],
+   "id": "RA093"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56459,
+     "line": 1224,
+     "old": "865_500",
+     "new": "843_600"
+    }
+   ],
+   "id": "RA094"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56520,
+     "line": 1226,
+     "old": "1_867_200",
+     "new": "1_819_800"
+    }
+   ],
+   "id": "RA095"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56812,
+     "line": 1234,
+     "old": "5_725_200",
+     "new": "5_580_100"
+    }
+   ],
+   "id": "RA096"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56837,
+     "line": 1234,
+     "old": "171_800",
+     "new": "167_400"
+    }
+   ],
+   "id": "RA097"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56889,
+     "line": 1235,
+     "old": "11_450_300",
+     "new": "11_160_200"
+    }
+   ],
+   "id": "RA098"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56915,
+     "line": 1235,
+     "old": "400_800",
+     "new": "390_600"
+    }
+   ],
+   "id": "RA099"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56967,
+     "line": 1236,
+     "old": "18_615_600",
+     "new": "18_143_900"
+    }
+   ],
+   "id": "RA100"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56995,
+     "line": 1236,
+     "old": "866_200",
+     "new": "844_200"
+    }
+   ],
+   "id": "RA101"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57056,
+     "line": 1238,
+     "old": "2_017_000",
+     "new": "1_965_900"
+    }
+   ],
+   "id": "RA102"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57348,
+     "line": 1246,
+     "old": "5_502_300",
+     "new": "5_389_100"
+    }
+   ],
+   "id": "RA103"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57373,
+     "line": 1246,
+     "old": "225_600",
+     "new": "221_000"
+    }
+   ],
+   "id": "RA104"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57425,
+     "line": 1247,
+     "old": "11_004_900",
+     "new": "10_778_500"
+    }
+   ],
+   "id": "RA105"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57453,
+     "line": 1247,
+     "old": "446_800",
+     "new": "437_600"
+    }
+   ],
+   "id": "RA106"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57533,
+     "line": 1248,
+     "old": "596_800",
+     "new": "587_600"
+    }
+   ],
+   "id": "RA107"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57613,
+     "line": 1249,
+     "old": "816_800",
+     "new": "807_600"
+    }
+   ],
+   "id": "RA108"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57674,
+     "line": 1251,
+     "old": "1_326_100",
+     "new": "1_298_900"
+    }
+   ],
+   "id": "RA109"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57736,
+     "line": 1252,
+     "old": "594_000",
+     "new": "581_800"
+    }
+   ],
+   "id": "RA110"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57754,
+     "line": 1252,
+     "old": "760_300",
+     "new": "744_600"
+    }
+   ],
+   "id": "RA111"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57779,
+     "line": 1252,
+     "old": "30_600",
+     "new": "30_000"
+    }
+   ],
+   "id": "RA112"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57798,
+     "line": 1252,
+     "old": "56_600",
+     "new": "55_400"
+    }
+   ],
+   "id": "RA113"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58386,
+     "line": 1263,
+     "old": "2_000",
+     "new": "2_100"
+    }
+   ],
+   "id": "RA114"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58396,
+     "line": 1263,
+     "old": "846_400",
+     "new": "1_046_400"
+    }
+   ],
+   "id": "RA115"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58751,
+     "line": 1273,
+     "old": "5_595_000",
+     "new": "5_453_200"
+    }
+   ],
+   "id": "RA116"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58778,
+     "line": 1273,
+     "old": "111_900",
+     "new": "109_100"
+    }
+   ],
+   "id": "RA117"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58830,
+     "line": 1274,
+     "old": "15_985_600",
+     "new": "15_580_500"
+    }
+   ],
+   "id": "RA118"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58858,
+     "line": 1274,
+     "old": "431_600",
+     "new": "420_700"
+    }
+   ],
+   "id": "RA119"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58919,
+     "line": 1276,
+     "old": "2_141_100",
+     "new": "2_038_100"
+    }
+   ],
+   "id": "RA120"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59211,
+     "line": 1284,
+     "old": "6_004_400",
+     "new": "5_852_300"
+    }
+   ],
+   "id": "RA121"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59236,
+     "line": 1284,
+     "old": "156_100",
+     "new": "152_200"
+    }
+   ],
+   "id": "RA122"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59288,
+     "line": 1285,
+     "old": "12_008_800",
+     "new": "11_704_500"
+    }
+   ],
+   "id": "RA123"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59316,
+     "line": 1285,
+     "old": "384_300",
+     "new": "374_500"
+    }
+   ],
+   "id": "RA124"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59368,
+     "line": 1286,
+     "old": "18_615_700",
+     "new": "18_144_000"
+    }
+   ],
+   "id": "RA125"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59396,
+     "line": 1286,
+     "old": "738_000",
+     "new": "719_300"
+    }
+   ],
+   "id": "RA126"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59476,
+     "line": 1287,
+     "old": "1_838_000",
+     "new": "1_819_300"
+    }
+   ],
+   "id": "RA127"
+  },
+  {
+   "class": "A",
+   "op": "A stale",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59539,
+     "line": 1289,
+     "old": "1_687_900",
+     "new": "1_645_200"
+    }
+   ],
+   "id": "RA128"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56837,
+     "line": 1234,
+     "old": "171_800",
+     "new": "171600"
+    }
+   ],
+   "id": "RB129"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56459,
+     "line": 1224,
+     "old": "865_500",
+     "new": "856500"
+    }
+   ],
+   "id": "RB130"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58129,
+     "line": 1260,
+     "old": "6_582_000",
+     "new": "658200"
+    }
+   ],
+   "id": "RB131"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51742,
+     "line": 1130,
+     "old": "1_079_500",
+     "new": "3079500"
+    }
+   ],
+   "id": "RB132"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53170,
+     "line": 1159,
+     "old": "19_040_500",
+     "new": "19400500"
+    }
+   ],
+   "id": "RB133"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51429,
+     "line": 1125,
+     "old": "165",
+     "new": "1650"
+    }
+   ],
+   "id": "RB134"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59476,
+     "line": 1287,
+     "old": "1_838_000",
+     "new": "1839000"
+    }
+   ],
+   "id": "RB135"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54432,
+     "line": 1183,
+     "old": "1_157_900",
+     "new": "1157090"
+    }
+   ],
+   "id": "RB136"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51511,
+     "line": 1127,
+     "old": "1_400",
+     "new": "14000"
+    }
+   ],
+   "id": "RB137"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59539,
+     "line": 1289,
+     "old": "1_687_900",
+     "new": "1681900"
+    }
+   ],
+   "id": "RB138"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56291,
+     "line": 1222,
+     "old": "860",
+     "new": "680"
+    }
+   ],
+   "id": "RB139"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55300,
+     "line": 1199,
+     "old": "2_357_600",
+     "new": "235760"
+    }
+   ],
+   "id": "RB140"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50942,
+     "line": 1114,
+     "old": "530",
+     "new": "535"
+    }
+   ],
+   "id": "RB141"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57056,
+     "line": 1238,
+     "old": "2_017_000",
+     "new": "2107000"
+    }
+   ],
+   "id": "RB142"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50132,
+     "line": 1090,
+     "old": "18_615_700",
+     "new": "1861570"
+    }
+   ],
+   "id": "RB143"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55043,
+     "line": 1196,
+     "old": "1_980",
+     "new": "1986"
+    }
+   ],
+   "id": "RB144"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54804,
+     "line": 1193,
+     "old": "1_450",
+     "new": "1405"
+    }
+   ],
+   "id": "RB145"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51379,
+     "line": 1124,
+     "old": "4_426",
+     "new": "44260"
+    }
+   ],
+   "id": "RB146"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55601,
+     "line": 1208,
+     "old": "879",
+     "new": "878"
+    }
+   ],
+   "id": "RB147"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50288,
+     "line": 1093,
+     "old": "1_687_900",
+     "new": "1687090"
+    }
+   ],
+   "id": "RB148"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56812,
+     "line": 1234,
+     "old": "5_725_200",
+     "new": "57252000"
+    }
+   ],
+   "id": "RB149"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50513,
+     "line": 1101,
+     "old": "350_000",
+     "new": "370000"
+    }
+   ],
+   "id": "RB150"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55893,
+     "line": 1212,
+     "old": "16_262_400",
+     "new": "16226400"
+    }
+   ],
+   "id": "RB151"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53252,
+     "line": 1160,
+     "old": "26_554_500",
+     "new": "265545000"
+    }
+   ],
+   "id": "RB152"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58067,
+     "line": 1259,
+     "old": "1_347",
+     "new": "6347"
+    }
+   ],
+   "id": "RB153"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57294,
+     "line": 1245,
+     "old": "505",
+     "new": "550"
+    }
+   ],
+   "id": "RB154"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54352,
+     "line": 1182,
+     "old": "461_800",
+     "new": "46180"
+    }
+   ],
+   "id": "RB155"
+  },
+  {
+   "class": "B",
+   "op": "B digit",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58751,
+     "line": 1273,
+     "old": "5_595_000",
+     "new": "5595040"
+    }
+   ],
+   "id": "RB156"
+  },
+  {
+   "class": "B",
+   "op": "B swap",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51399,
+     "line": 1124,
+     "old": "426",
+     "new": "246"
+    }
+   ],
+   "id": "RB157"
+  },
+  {
+   "class": "B",
+   "op": "B shift",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58306,
+     "line": 1262,
+     "old": "1_900",
+     "new": "19000"
+    }
+   ],
+   "id": "RB158"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59228,
+     "line": 1284,
+     "old": "900",
+     "new": "156_100"
+    },
+    {
+     "at": 59236,
+     "line": 1284,
+     "old": "156_100",
+     "new": "900"
+    }
+   ],
+   "id": "RC159"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58146,
+     "line": 1260,
+     "old": "1_660",
+     "new": "340_700"
+    },
+    {
+     "at": 58156,
+     "line": 1260,
+     "old": "340_700",
+     "new": "1_660"
+    }
+   ],
+   "id": "RC160"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52194,
+     "line": 1142,
+     "old": "1_200",
+     "new": "439_500"
+    },
+    {
+     "at": 52204,
+     "line": 1142,
+     "old": "439_500",
+     "new": "1_200"
+    }
+   ],
+   "id": "RC161"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55841,
+     "line": 1211,
+     "old": "391_700",
+     "new": "16_262_400"
+    },
+    {
+     "at": 55893,
+     "line": 1212,
+     "old": "16_262_400",
+     "new": "391_700"
+    }
+   ],
+   "id": "RC162"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56211,
+     "line": 1221,
+     "old": "0",
+     "new": "590"
+    },
+    {
+     "at": 56220,
+     "line": 1221,
+     "old": "590",
+     "new": "0"
+    }
+   ],
+   "id": "RC163"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52097,
+     "line": 1141,
+     "old": "6_242_400",
+     "new": "1_000"
+    },
+    {
+     "at": 52114,
+     "line": 1141,
+     "old": "1_000",
+     "new": "6_242_400"
+    }
+   ],
+   "id": "RC164"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50708,
+     "line": 1108,
+     "old": "42_800",
+     "new": "7_080_000"
+    },
+    {
+     "at": 50794,
+     "line": 1111,
+     "old": "7_080_000",
+     "new": "42_800"
+    }
+   ],
+   "id": "RC165"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55053,
+     "line": 1196,
+     "old": "1_178_700",
+     "new": "29_473_400"
+    },
+    {
+     "at": 55107,
+     "line": 1197,
+     "old": "29_473_400",
+     "new": "1_178_700"
+    }
+   ],
+   "id": "RC166"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 54245,
+     "line": 1181,
+     "old": "5_369_300",
+     "new": "1_400"
+    },
+    {
+     "at": 54262,
+     "line": 1181,
+     "old": "1_400",
+     "new": "5_369_300"
+    }
+   ],
+   "id": "RC167"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 58778,
+     "line": 1273,
+     "old": "111_900",
+     "new": "15_985_600"
+    },
+    {
+     "at": 58830,
+     "line": 1274,
+     "old": "15_985_600",
+     "new": "111_900"
+    }
+   ],
+   "id": "RC168"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 57603,
+     "line": 1249,
+     "old": "1_316",
+     "new": "816_800"
+    },
+    {
+     "at": 57613,
+     "line": 1249,
+     "old": "816_800",
+     "new": "1_316"
+    }
+   ],
+   "id": "RC169"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 55982,
+     "line": 1214,
+     "old": "1_235_000",
+     "new": "0"
+    },
+    {
+     "at": 56211,
+     "line": 1221,
+     "old": "0",
+     "new": "1_235_000"
+    }
+   ],
+   "id": "RC170"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 56837,
+     "line": 1234,
+     "old": "171_800",
+     "new": "11_450_300"
+    },
+    {
+     "at": 56889,
+     "line": 1235,
+     "old": "11_450_300",
+     "new": "171_800"
+    }
+   ],
+   "id": "RC171"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51379,
+     "line": 1124,
+     "old": "4_426",
+     "new": "426"
+    },
+    {
+     "at": 51399,
+     "line": 1124,
+     "old": "426",
+     "new": "4_426"
+    }
+   ],
+   "id": "RC172"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 53198,
+     "line": 1159,
+     "old": "1_333_100",
+     "new": "26_554_500"
+    },
+    {
+     "at": 53252,
+     "line": 1160,
+     "old": "26_554_500",
+     "new": "1_333_100"
+    }
+   ],
+   "id": "RC173"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 50596,
+     "line": 1104,
+     "old": "420_900",
+     "new": "347_700"
+    },
+    {
+     "at": 50627,
+     "line": 1105,
+     "old": "347_700",
+     "new": "420_900"
+    }
+   ],
+   "id": "RC174"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52853,
+     "line": 1155,
+     "old": "5_036_300",
+     "new": "770"
+    },
+    {
+     "at": 52870,
+     "line": 1155,
+     "old": "770",
+     "new": "5_036_300"
+    }
+   ],
+   "id": "RC175"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 51666,
+     "line": 1129,
+     "old": "840_800",
+     "new": "13_641_000"
+    },
+    {
+     "at": 51714,
+     "line": 1130,
+     "old": "13_641_000",
+     "new": "840_800"
+    }
+   ],
+   "id": "RC176"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 59466,
+     "line": 1287,
+     "old": "1_500",
+     "new": "1_838_000"
+    },
+    {
+     "at": 59476,
+     "line": 1287,
+     "old": "1_838_000",
+     "new": "1_500"
+    }
+   ],
+   "id": "RC177"
+  },
+  {
+   "class": "C",
+   "op": "C neighbours swapped",
+   "file": "src/data/amounts.rs",
+   "edits": [
+    {
+     "at": 52051,
+     "line": 1140,
+     "old": "0",
+     "new": "6_242_400"
+    },
+    {
+     "at": 52097,
+     "line": 1141,
+     "old": "6_242_400",
+     "new": "0"
+    }
+   ],
+   "id": "RC178"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/self_employed.rs",
+   "function": "week",
+   "edits": [
+    {
+     "at": 942,
+     "line": 25,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF179"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/quebec.rs",
+   "function": "t3",
+   "edits": [
+    {
+     "at": 3201,
+     "line": 93,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF180"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/annual.rs",
+   "function": "fed_tax",
+   "edits": [
+    {
+     "at": 606,
+     "line": 15,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF181"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/payroll_tax.rs",
+   "function": "prorate",
+   "edits": [
+    {
+     "at": 2515,
+     "line": 80,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF182"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/deduction.rs",
+   "function": "prorate",
+   "edits": [
+    {
+     "at": 2063,
+     "line": 87,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF183"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/deduction.rs",
+   "function": "base_after_move",
+   "edits": [
+    {
+     "at": 2567,
+     "line": 104,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF184"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/quebec.rs",
+   "function": "qpip_on",
+   "edits": [
+    {
+     "at": 2374,
+     "line": 70,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF185"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/deduction.rs",
+   "function": "k2",
+   "edits": [
+    {
+     "at": 6554,
+     "line": 232,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF186"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "cumulative_h",
+   "edits": [
+    {
+     "at": 4668,
+     "line": 129,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF187"
+  },
+  {
+   "class": "F",
+   "op": "F rounding",
+   "file": "src/rules/cumulative.rs",
+   "function": "period_tax",
+   "edits": [
+    {
+     "at": 3143,
+     "line": 92,
+     "old": "round_div(",
+     "new": "crate::arith::fdiv("
+    }
+   ],
+   "id": "RF188"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/deduction.rs",
+   "function": "cpp_base_text",
+   "edits": [
+    {
+     "at": 5212,
+     "line": 188,
+     "old": " <= ",
+     "new": " < "
+    }
+   ],
+   "id": "RH189"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "tax_on_lump",
+   "edits": [
+    {
+     "at": 3209,
+     "line": 87,
+     "old": " <= ",
+     "new": " < "
+    }
+   ],
+   "id": "RH190"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/employer.rs",
+   "function": "territorial_year",
+   "edits": [
+    {
+     "at": 3887,
+     "line": 100,
+     "old": " <= ",
+     "new": " < "
+    }
+   ],
+   "id": "RH191"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/payroll_tax.rs",
+   "function": "calc",
+   "edits": [
+    {
+     "at": 1977,
+     "line": 65,
+     "old": " <= ",
+     "new": " < "
+    }
+   ],
+   "id": "RH192"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/t4.rs",
+   "function": "summary",
+   "edits": [
+    {
+     "at": 14522,
+     "line": 395,
+     "old": " < ",
+     "new": " <= "
+    }
+   ],
+   "id": "RH193"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/provinces.rs",
+   "function": "health_premium",
+   "edits": [
+    {
+     "at": 760,
+     "line": 25,
+     "old": " <= ",
+     "new": " < "
+    }
+   ],
+   "id": "RH194"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/rl1.rs",
+   "function": "problem",
+   "edits": [
+    {
+     "at": 6376,
+     "line": 155,
+     "old": " < ",
+     "new": " <= "
+    }
+   ],
+   "id": "RH195"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/payroll_tax.rs",
+   "function": "calculate",
+   "edits": [
+    {
+     "at": 5351,
+     "line": 157,
+     "old": " < ",
+     "new": " <= "
+    }
+   ],
+   "id": "RH196"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/payroll_tax.rs",
+   "function": "calc",
+   "edits": [
+    {
+     "at": 2055,
+     "line": 67,
+     "old": " <= ",
+     "new": " < "
+    }
+   ],
+   "id": "RH197"
+  },
+  {
+   "class": "H",
+   "op": "H boundary",
+   "file": "src/rules/payroll_tax.rs",
+   "function": "calculate",
+   "edits": [
+    {
+     "at": 4956,
+     "line": 148,
+     "old": " < ",
+     "new": " <= "
+    }
+   ],
+   "id": "RH198"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/pspa.rs",
+   "function": "modified",
+   "edits": [
+    {
+     "at": 1360,
+     "line": 37,
+     "old": " - transfers",
+     "new": ""
+    }
+   ],
+   "id": "RH199"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/bonus.rs",
+   "function": "a2",
+   "edits": [
+    {
+     "at": 4967,
+     "line": 130,
+     "old": " - y.f4",
+     "new": ""
+    }
+   ],
+   "id": "RH200"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/quebec.rs",
+   "function": "bonus_step2",
+   "edits": [
+    {
+     "at": 5338,
+     "line": 158,
+     "old": " + y.last",
+     "new": ""
+    }
+   ],
+   "id": "RH201"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/pension.rs",
+   "function": "limits",
+   "edits": [
+    {
+     "at": 3455,
+     "line": 97,
+     "old": " - sharing_most",
+     "new": ""
+    }
+   ],
+   "id": "RH202"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/pier.rs",
+   "function": "line",
+   "edits": [
+    {
+     "at": 2821,
+     "line": 78,
+     "old": " - required",
+     "new": ""
+    }
+   ],
+   "id": "RH203"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/rl1.rs",
+   "function": "summary",
+   "edits": [
+    {
+     "at": 13515,
+     "line": 371,
+     "old": " + x.tax25",
+     "new": ""
+    }
+   ],
+   "id": "RH204"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/bonus.rs",
+   "function": "fed_bonus",
+   "edits": [
+    {
+     "at": 6717,
+     "line": 198,
+     "old": " - y.f3",
+     "new": ""
+    }
+   ],
+   "id": "RH205"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/deduction.rs",
+   "function": "ei",
+   "edits": [
+    {
+     "at": 4534,
+     "line": 170,
+     "old": " + x.adj_ie",
+     "new": ""
+    }
+   ],
+   "id": "RH206"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/quebec.rs",
+   "function": "bonus_step1",
+   "edits": [
+    {
+     "at": 6006,
+     "line": 178,
+     "old": " + y.last",
+     "new": ""
+    }
+   ],
+   "id": "RH207"
+  },
+  {
+   "class": "H",
+   "op": "H dropped",
+   "file": "src/rules/pension.rs",
+   "function": "shares",
+   "edits": [
+    {
+     "at": 3867,
+     "line": 108,
+     "old": " + w",
+     "new": ""
+    }
+   ],
+   "id": "RH208"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/deduction.rs",
+   "function": "c",
+   "edits": [
+    {
+     "at": 3600,
+     "line": 140,
+     "old": ".min(",
+     "new": ".max("
+    }
+   ],
+   "id": "RH209"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/deduction.rs",
+   "function": "cpp_base_text",
+   "edits": [
+    {
+     "at": 5411,
+     "line": 192,
+     "old": ".max(",
+     "new": ".min("
+    }
+   ],
+   "id": "RH210"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/payroll_tax.rs",
+   "function": "calc",
+   "edits": [
+    {
+     "at": 3403,
+     "line": 102,
+     "old": ".min(",
+     "new": ".max("
+    }
+   ],
+   "id": "RH211"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/provinces.rs",
+   "function": "health_premium",
+   "edits": [
+    {
+     "at": 1000,
+     "line": 30,
+     "old": ".min(",
+     "new": ".max("
+    }
+   ],
+   "id": "RH212"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/provinces.rs",
+   "function": "s",
+   "edits": [
+    {
+     "at": 2462,
+     "line": 71,
+     "old": ".min(",
+     "new": ".max("
+    }
+   ],
+   "id": "RH213"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/provinces.rs",
+   "function": "s",
+   "edits": [
+    {
+     "at": 2541,
+     "line": 71,
+     "old": ".max(",
+     "new": ".min("
+    }
+   ],
+   "id": "RH214"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/deduction.rs",
+   "function": "cpp_base_text",
+   "edits": [
+    {
+     "at": 5400,
+     "line": 192,
+     "old": ".min(",
+     "new": ".max("
+    }
+   ],
+   "id": "RH215"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/deduction.rs",
+   "function": "ei_moved",
+   "edits": [
+    {
+     "at": 4423,
+     "line": 164,
+     "old": ".max(",
+     "new": ".min("
+    }
+   ],
+   "id": "RH216"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/quebec.rs",
+   "function": "qpip_on",
+   "edits": [
+    {
+     "at": 2420,
+     "line": 70,
+     "old": ".max(",
+     "new": ".min("
+    }
+   ],
+   "id": "RH217"
+  },
+  {
+   "class": "H",
+   "op": "H lesser",
+   "file": "src/rules/pension.rs",
+   "function": "credit",
+   "edits": [
+    {
+     "at": 2360,
+     "line": 66,
+     "old": ".max(",
+     "new": ".min("
+    }
+   ],
+   "id": "RH218"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/pier.rs",
+   "function": "line",
+   "edits": [
+    {
+     "at": 2785,
+     "line": 78,
+     "old": " - ",
+     "new": " + "
+    }
+   ],
+   "id": "RH219"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "lump1_income",
+   "edits": [
+    {
+     "at": 2898,
+     "line": 82,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH220"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/bonus.rs",
+   "function": "c",
+   "edits": [
+    {
+     "at": 1538,
+     "line": 45,
+     "old": " - ",
+     "new": " + "
+    }
+   ],
+   "id": "RH221"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/t4.rs",
+   "function": "code_problem",
+   "edits": [
+    {
+     "at": 5255,
+     "line": 163,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH222"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/rl1.rs",
+   "function": "summary",
+   "edits": [
+    {
+     "at": 13584,
+     "line": 373,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH223"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/t4.rs",
+   "function": "code_problem",
+   "edits": [
+    {
+     "at": 5508,
+     "line": 170,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH224"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "tax_on_lump",
+   "edits": [
+    {
+     "at": 3196,
+     "line": 87,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH225"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/annual.rs",
+   "function": "prov_tax",
+   "edits": [
+    {
+     "at": 1956,
+     "line": 51,
+     "old": " - ",
+     "new": " + "
+    }
+   ],
+   "id": "RH226"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "tax_on_lump",
+   "edits": [
+    {
+     "at": 3186,
+     "line": 87,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH227"
+  },
+  {
+   "class": "H",
+   "op": "H operator",
+   "file": "src/rules/commission.rs",
+   "function": "c2",
+   "edits": [
+    {
+     "at": 1515,
+     "line": 56,
+     "old": " + ",
+     "new": " - "
+    }
+   ],
+   "id": "RH228"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/commission.rs",
+   "function": "c2",
+   "edits": [
+    {
+     "at": 1518,
+     "line": 56,
+     "old": "x.adj_gross",
+     "new": "x.piytd"
+    }
+   ],
+   "id": "RH229"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/pier.rs",
+   "function": "check",
+   "edits": [
+    {
+     "at": 3452,
+     "line": 100,
+     "old": "s.pm",
+     "new": "s.box16a"
+    }
+   ],
+   "id": "RH230"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/t4.rs",
+   "function": "summary",
+   "edits": [
+    {
+     "at": 14592,
+     "line": 396,
+     "old": "x.paid",
+     "new": "x.box16a"
+    }
+   ],
+   "id": "RH231"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "tax_varies",
+   "edits": [
+    {
+     "at": 5313,
+     "line": 142,
+     "old": "u.n",
+     "new": "u.m"
+    }
+   ],
+   "id": "RH232"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/bonus.rs",
+   "function": "income2",
+   "edits": [
+    {
+     "at": 5212,
+     "line": 139,
+     "old": "y.pay",
+     "new": "y.b1"
+    }
+   ],
+   "id": "RH233"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/commission.rs",
+   "function": "t2",
+   "edits": [
+    {
+     "at": 3102,
+     "line": 95,
+     "old": "x.tcp",
+     "new": "x.extras"
+    }
+   ],
+   "id": "RH234"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "csa",
+   "edits": [
+    {
+     "at": 1911,
+     "line": 51,
+     "old": "y.pay",
+     "new": "y.b"
+    }
+   ],
+   "id": "RH235"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/pier.rs",
+   "function": "check",
+   "edits": [
+    {
+     "at": 3756,
+     "line": 108,
+     "old": "s.pm",
+     "new": "s.quebec"
+    }
+   ],
+   "id": "RH236"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/quebec.rs",
+   "function": "bonus_reg_t1",
+   "edits": [
+    {
+     "at": 4970,
+     "line": 146,
+     "old": "y.pay",
+     "new": "y.b"
+    }
+   ],
+   "id": "RH237"
+  },
+  {
+   "class": "H",
+   "op": "H variable",
+   "file": "src/rules/quebec_tax.rs",
+   "function": "tax_on_lump",
+   "edits": [
+    {
+     "at": 3199,
+     "line": 87,
+     "old": "y.b1",
+     "new": "y.f5bytd"
+    }
+   ],
+   "id": "RH238"
+  }
+ ]
+}

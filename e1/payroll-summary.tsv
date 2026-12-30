@@ -1,0 +1,10 @@
+step	exit	seconds
+01-no-unfinished-ci	0	0
+02-no-unfinished-strict	0	0
+03-generated-up-to-date	0	0
+04-amounts-match-documents	0	0
+05-lake-build	0	344
+07-vectors-up-to-date	0	180
+08-test-oracle	0	3
+09-check-schemas	0	4
+10-readiness	0	0

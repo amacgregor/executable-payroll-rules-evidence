@@ -1,0 +1,52 @@
+{"id": "A018", "class": "A", "paths": ["federal.bpaEnd"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A024", "class": "A", "paths": ["provinces.AB.A[2]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A066", "class": "A", "paths": ["provinces.NS.A[2]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A126", "class": "A", "paths": ["quebec.tax.K[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B180", "class": "B", "paths": ["provinces.NL.V[6]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A019", "class": "A", "paths": ["federal.bpaMax"], "changed_tests": 282, "failed_tests": 250, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "A049", "class": "A", "paths": ["provinces.NB.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A055", "class": "A", "paths": ["provinces.NL.A[6]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A073", "class": "A", "paths": ["provinces.NS.basic"], "changed_tests": 1, "failed_tests": 1, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "A121", "class": "A", "paths": ["quebec.tax.A[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A127", "class": "A", "paths": ["quebec.tax.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B145", "class": "B", "paths": ["provinces.NS.basic"], "changed_tests": 1, "failed_tests": 1, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "B151", "class": "B", "paths": ["provinces.SK.A[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A020", "class": "A", "paths": ["federal.bpaMin"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A026", "class": "A", "paths": ["provinces.AB.A[4]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A032", "class": "A", "paths": ["provinces.AB.KP[5]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A056", "class": "A", "paths": ["provinces.NL.A[7]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A062", "class": "A", "paths": ["provinces.NL.KP[6]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A074", "class": "A", "paths": ["provinces.NT.A[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A080", "class": "A", "paths": ["provinces.NT.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A116", "class": "A", "paths": ["quebec.qpip.employerMax"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A122", "class": "A", "paths": ["quebec.tax.A[2]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A128", "class": "A", "paths": ["quebec.tax.workersMax"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B152", "class": "B", "paths": ["quebec.tax.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B164", "class": "B", "paths": ["provinces.BC.basic"], "changed_tests": 1, "failed_tests": 1, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "A021", "class": "A", "paths": ["federal.bpaStart"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A027", "class": "A", "paths": ["provinces.AB.A[5]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A033", "class": "A", "paths": ["provinces.AB.basic"], "changed_tests": 1, "failed_tests": 1, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "A045", "class": "A", "paths": ["provinces.NB.A[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A063", "class": "A", "paths": ["provinces.NL.KP[7]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A087", "class": "A", "paths": ["provinces.NU.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A105", "class": "A", "paths": ["provinces.SK.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A117", "class": "A", "paths": ["quebec.qpip.maxInsurable"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A123", "class": "A", "paths": ["quebec.tax.A[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B135", "class": "B", "paths": ["provinces.NU.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B159", "class": "B", "paths": ["quebec.tax.T[2]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A052", "class": "A", "paths": ["provinces.NL.A[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A064", "class": "A", "paths": ["provinces.NL.basic"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A076", "class": "A", "paths": ["provinces.NT.A[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A094", "class": "A", "paths": ["provinces.ON.basic"], "changed_tests": 275, "failed_tests": 238, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "A124", "class": "A", "paths": ["quebec.tax.K[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B142", "class": "B", "paths": ["provinces.NS.A[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "C214", "class": "C", "paths": ["quebec.tax.T[0]", "quebec.tax.T[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A005", "class": "A", "paths": ["cpp.yampe"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A023", "class": "A", "paths": ["provinces.AB.A[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A053", "class": "A", "paths": ["provinces.NL.A[4]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A083", "class": "A", "paths": ["provinces.NU.A[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A101", "class": "A", "paths": ["provinces.SK.A[1]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "A113", "class": "A", "paths": ["provinces.YT.basic"], "changed_tests": 1, "failed_tests": 1, "pdoc_rejects": true, "exit": 1, "first": "error: Tactic `decide` proved that the proposition"}
+{"id": "A125", "class": "A", "paths": ["quebec.tax.K[2]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B143", "class": "B", "paths": ["provinces.NL.KP[6]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
+{"id": "B155", "class": "B", "paths": ["quebec.tax.K[3]"], "changed_tests": 0, "failed_tests": 0, "pdoc_rejects": false}
