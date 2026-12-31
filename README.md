@@ -1,4 +1,4 @@
-# Evidence for *Executable Payroll Rules: A Formally Checked Reference for Canadian Payroll*
+# Evidence for *Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates*
 
 [![DOI](https://zenodo.org/badge/github/1518423084.svg)](https://doi.org/10.5281/zenodo.25802725)
 
@@ -12,14 +12,14 @@ payroll deduction formulas.
 
 | Folder | Experiment | Tables in the paper |
 |---|---|---|
-| [`e1/`](e1) | [Clean builds of the repositories](#clean-builds) | Section VIII-B |
+| [`e1/`](e1) | [Clean builds of the repositories](#clean-builds) | Section VII-D |
 | [`e1b/`](e1b) | [Clean build after the fixes](#clean-builds) | I, and the build facts in Section III-C |
-| [`e2/`](e2) | [Replay of the January 2027 update](#replay) | IV, V |
-| [`e4/`](e4) | [Wrong amounts](#wrong-amounts) | II, III, VI |
-| [`e4/`](e4) | [Rule switches](#rule-switches) | II, VI, IX |
-| [`e4/`](e4) | [Changed formulas](#changed-formulas) | II, VI, X, XI |
-| [`e5/`](e5) | [Errors in the Rust library](#rust-library) | VII |
-| [`e8/`](e8) | [Recount of the calculator results](#calculator-results) | VIII |
+| [`e2/`](e2) | [Replay of the January 2027 update](#replay) | V, VI |
+| [`e4/`](e4) | [Wrong amounts](#wrong-amounts) | III, IV, X |
+| [`e4/`](e4) | [Rule switches](#rule-switches) | III, VII, X |
+| [`e4/`](e4) | [Changed formulas](#changed-formulas) | III, VIII, IX, X |
+| [`e5/`](e5) | [Errors in the Rust library](#rust-library) | XI |
+| [`e8/`](e8) | [Recount of the calculator results](#calculator-results) | II |
 
 The folder names are the experiment numbers of the evaluation plan. The logs use them too: `E4a` is wrong amounts,
 `E4b` is rule switches and `E4c` is changed formulas.
@@ -43,21 +43,22 @@ No output from `diff` means that the recount matches the stored file. To compare
 | Table | Where its numbers are |
 |---|---|
 | I | No numbers. `e1b/summary.tsv` has the result of each CI step |
-| II | The number of errors of each kind, in the `seeds` columns of `summary.md`, E4a to E4c |
-| III | `summary.md`, E4a, the second table, "With the PDOC tests regenerated". The first table is from before that rerun |
-| IV | `e2/count-replay.txt` |
-| V | `e2/partB-f62c3b5.json` and `e2/partB-f62c3b5-reading.md` |
-| VI, amounts | The `all` row of the table used for Table III |
-| VI, rule switches | The `all` row of E4b. The six that pass all fail vector drift, so the last column is 20 + 6 |
-| VI, formulas | The list under the table in `e4/formulas-split.md`. The last column is 60 less the 19 in E4c that pass every CI step |
-| VII | `summary.md`, E5. Amounts are the sum of the A, B and C rows, and formulas are the sum of the F and H rows |
-| VIII | `e8/recount.json`, as described below |
-| IX | `summary.md`, E4b. Add the two E rows, the two "G province" rows and the two "G calculator setting" rows |
-| X | `e4/formulas-split.md` for the changes that the build rejects, and the first two rows of E4c for the rest |
-| XI | `summary.md`, E4c, the table under "Of the 19 that pass every step" |
+| II | `e8/recount.json`, as described below |
+| III | The number of errors of each kind, in the `seeds` columns of `summary.md`, E4a to E4c |
+| IV | `summary.md`, E4a, the second table, "With the PDOC tests regenerated". The first table is from before that rerun |
+| V | `e2/count-replay.txt` |
+| VI | `e2/partB-f62c3b5.json` and `e2/partB-f62c3b5-reading.md` |
+| VII | `summary.md`, E4b. Add the two E rows, the two "G province" rows and the two "G calculator setting" rows |
+| VIII | `e4/formulas-split.md` for the changes that the build rejects, and the first two rows of E4c for the rest |
+| IX | `summary.md`, E4c, the table under "Of the 19 that pass every step" |
+| X, amounts | The `all` row of the table used for Table IV |
+| X, rule switches | The `all` row of E4b. The six that pass all fail vector drift, so the last column is 20 + 6 |
+| X, formulas | The list under the table in `e4/formulas-split.md`. The last column is 60 less the 19 in E4c that pass every CI step |
+| XI | `summary.md`, E5. Amounts are the sum of the A, B and C rows, and formulas are the sum of the F and H rows |
 
-For Table VIII, "Answered" for PDOC is the 3,868 compared cases plus the 23 that are not explained. "Same as the published
-formulas" is the compared cases less the cases that need a named difference: 3,868 − 1,029 for PDOC and 93 − 43 for WebRAS.
+For Table II, "Answered" for PDOC is the 3,868 compared cases plus the 23 that are not explained. "Matches the
+published formulas" is the compared cases less the cases that match only with departures on, which `recount.json` calls
+named differences: 3,868 − 1,029 for PDOC and 93 − 43 for WebRAS.
 
 ## Set up a new run
 
