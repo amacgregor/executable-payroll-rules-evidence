@@ -12,30 +12,52 @@ payroll deduction formulas.
 
 | Folder | Experiment | Tables in the paper |
 |---|---|---|
-| [`e1/`](e1) | [Clean builds of the repositories](#clean-builds) | Section 8.2 |
-| [`e1b/`](e1b) | [Clean build after the fixes](#clean-builds) | 1 |
-| [`e2/`](e2) | [Replay of the January 2027 update](#replay) | 4, 5 |
-| [`e4/`](e4) | [Wrong amounts](#wrong-amounts) | 3, 6 |
-| [`e4/`](e4) | [Rule switches](#rule-switches) | 6, 9 |
-| [`e4/`](e4) | [Changed formulas](#changed-formulas) | 6, 10, 11 |
-| [`e5/`](e5) | [Errors in the Rust library](#rust-library) | 7 |
-| [`e8/`](e8) | [Recount of the calculator results](#calculator-results) | 8 |
+| [`e1/`](e1) | [Clean builds of the repositories](#clean-builds) | Section VIII-B |
+| [`e1b/`](e1b) | [Clean build after the fixes](#clean-builds) | I, and the build facts in Section III-C |
+| [`e2/`](e2) | [Replay of the January 2027 update](#replay) | IV, V |
+| [`e4/`](e4) | [Wrong amounts](#wrong-amounts) | II, III, VI |
+| [`e4/`](e4) | [Rule switches](#rule-switches) | II, VI, IX |
+| [`e4/`](e4) | [Changed formulas](#changed-formulas) | II, VI, X, XI |
+| [`e5/`](e5) | [Errors in the Rust library](#rust-library) | VII |
+| [`e8/`](e8) | [Recount of the calculator results](#calculator-results) | VIII |
 
 The folder names are the experiment numbers of the evaluation plan. The logs use them too: `E4a` is wrong amounts,
 `E4b` is rule switches and `E4c` is changed formulas.
 
 ## Check the tables without a build
 
-These commands read the recorded results. They need Python 3.12. The last two also need a clone of
-`lean-payroll-ca` at `9b64a2f`.
+These commands read the recorded results and repeat no experiment. They need Python 3.12 and a clone of `lean-payroll-ca`
+at `9b64a2f`. Run them from the root of this repository:
 
 ```bash
+git clone https://github.com/amacgregor/lean-payroll-ca ../lean-payroll-ca-9b64a2f
+git -C ../lean-payroll-ca-9b64a2f checkout 9b64a2f3678eefe2f8d6ace69ec4a746c06042cd
 python3 -I analyze.py . | diff - summary.md
-python3 -I e4/formulas_split.py <clone> . | diff - e4/formulas-split.md
-python3 -I e2/count_replay.py <clone> . | diff - e2/count-replay.txt
+python3 -I e4/formulas_split.py ../lean-payroll-ca-9b64a2f . | diff - e4/formulas-split.md
+python3 -I e2/count_replay.py ../lean-payroll-ca-9b64a2f . | diff - e2/count-replay.txt
+python3 -I e8/recount.py ../lean-payroll-ca-9b64a2f | diff - e8/recount.json
 ```
 
-No output from `diff` means that the tables match.
+No output from `diff` means that the recount matches the stored file. To compare the stored files with the paper:
+
+| Table | Where its numbers are |
+|---|---|
+| I | No numbers. `e1b/summary.tsv` has the result of each CI step |
+| II | The number of errors of each kind, in the `seeds` columns of `summary.md`, E4a to E4c |
+| III | `summary.md`, E4a, the second table, "With the PDOC tests regenerated". The first table is from before that rerun |
+| IV | `e2/count-replay.txt` |
+| V | `e2/partB-f62c3b5.json` and `e2/partB-f62c3b5-reading.md` |
+| VI, amounts | The `all` row of the table used for Table III |
+| VI, rule switches | The `all` row of E4b. The six that pass all fail vector drift, so the last column is 20 + 6 |
+| VI, formulas | The list under the table in `e4/formulas-split.md`. The last column is 60 less the 19 in E4c that pass every CI step |
+| VII | `summary.md`, E5. Amounts are the sum of the A, B and C rows, and formulas are the sum of the F and H rows |
+| VIII | `e8/recount.json`, as described below |
+| IX | `summary.md`, E4b. Add the two E rows, the two "G province" rows and the two "G calculator setting" rows |
+| X | `e4/formulas-split.md` for the changes that the build rejects, and the first two rows of E4c for the rest |
+| XI | `summary.md`, E4c, the table under "Of the 19 that pass every step" |
+
+For Table VIII, "Answered" for PDOC is the 3,868 compared cases plus the 23 that are not explained. "Same as the published
+formulas" is the compared cases less the cases that need a named difference: 3,868 − 1,029 for PDOC and 93 − 43 for WebRAS.
 
 ## Set up a new run
 
@@ -106,6 +128,16 @@ python3 $EV/e2/enter_2027_01.py $WORK/replay
 python3 $EV/e2/enter_quebec_2027_01.py $WORK/replay
 ```
 
+The second script writes a source note that `check_amounts.py` in `lean-payroll-ca` can't read, so the document comparison
+stops with a `TypeError`. The agent made this mistake during the replay, and `e2/partA-quebec.log` records it. Correct the
+note, then compare the entry with the documents and with the stored file:
+
+```bash
+sed -i.bak 's/TP-1015.F (2027-01), replayed entry/TP-1015.F-V (2027-01)/' $WORK/replay/amounts/2027-01.json
+(cd $WORK/replay && python3 scripts/check_amounts.py)
+diff $WORK/replay/amounts/2027-01.json $EV/e2/partA-entered-2027-01.json
+```
+
 The July 2027 edition at `f62c3b5`, in a copy of the clone that the clean build made:
 
 ```bash
@@ -116,7 +148,7 @@ python3 -I $EV/e2/partB_f62c3b5.py $WORK/fixed-2027-07 $WORK/out/e2 $EV/e1b/run_
 | File in `e2/` | Contents |
 |---|---|
 | `count-replay.txt` | The number of amounts typed (270) and the number that differ (0) |
-| `partA-entered-2027-01.json` | The January 2027 file as the agent entered it |
+| `partA-entered-2027-01.json` | The January 2027 file as the agent entered it, with the source note corrected |
 | `step1.log`, `partA.log`, `partA-quebec.log` | The January 2027 entry, with the checksums of the documents |
 | `partB.log` | The July 2027 edition at `9b64a2f` |
 | `partB-f62c3b5.log`, `.json`, `-ci/` | The July 2027 edition at `f62c3b5` |
@@ -141,8 +173,12 @@ The second repeats the document comparison at `f62c3b5`.
 
 ```bash
 python3 -I $EV/e4/amounts_pdoc_regenerated.py scratch out/e4 out/e4/amounts-pdoc-regenerated.jsonl
-python3 $EV/e4/amounts_recheck.py fixed out/e4/plan.json out/e4 out/e4/amounts-recheck-f62c3b5.jsonl
+python3 $EV/e4/amounts_recheck.py fixed out/e4/plan.json $EV/e4 out/e4/amounts-recheck-f62c3b5.jsonl
 ```
+
+The second script needs no Lean build. Its third argument is the folder with the `results-w*.jsonl` files of the first run,
+here the stored ones. It prints how many errors are rejected and how many have the same result as in that run, 239 for both.
+If the folder has no results, the second count is 0, which doesn't mean that the results differ.
 
 Results: `results-w*.jsonl`, `amounts-pdoc-regenerated.jsonl` and `amounts-recheck-f62c3b5.jsonl`.
 
