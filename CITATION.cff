@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these scripts or results, please cite them as below."
 type: dataset
-title: "Evidence for Executable Payroll Rules: A Formally Checked Reference for Canadian Payroll"
+title: "Evidence for Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates"
 abstract: "The scripts, frozen plans and raw results behind the evaluation in the paper: seeded errors in amounts, rules and formulas of a Lean 4 specification of Canada's payroll deduction formulas, one replayed edition update, and the same errors seeded in a downstream library."
 authors:
   - family-names: MacGregor
